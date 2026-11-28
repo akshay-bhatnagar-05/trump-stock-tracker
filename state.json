@@ -3,26 +3,6 @@
     {
       "keyword": "nvidia",
       "ticker": "NVDA",
-      "date_detected": "2026-11-24T00:42:44.111399",
-      "price_at_detection": 165.05,
-      "headline": "Congratulations to NVIDIA on having made, what I consider to be, an absolutely GREAT decision! President DONALD J. TRUMP",
-      "url": "https://www.trumpstruth.org/statuses/43715",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
-      "date_detected": "2026-11-24T00:42:44.377488",
-      "price_at_detection": 59.66,
-      "headline": "Is the AI Stock Market Boom Coming to an End?",
-      "url": "https://newsonjapan.com/article/151486.php",
-      "source": "Newsonjapan.com",
-      "direct": false
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
       "date_detected": "2026-11-25T22:21:33.723363",
       "price_at_detection": 149.3,
       "headline": "Congratulations to NVIDIA on having made, what I consider to be, an absolutely GREAT decision! President DONALD J. TRUMP",
@@ -138,6 +118,46 @@
       "headline": "Trump's fresh tariff threats: Seafood exports in a squeeze, rice unscathed",
       "url": "https://www.business-standard.com/economy/news/trump-s-fresh-tariff-threats-seafood-exports-in-a-squeeze-rice-unscathed-126112601365_1.html",
       "source": "Business Standard",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-11-28T20:50:33.162405",
+      "price_at_detection": 57.4,
+      "headline": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) \u2014 She says, \u201cArtificial,\u201d over and over again. Can someone please explain to her that it\u2019s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43771",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-11-28T20:50:33.291668",
+      "price_at_detection": 150.49,
+      "headline": "Nvidia's most powerful computer chips discovered at Chinese facility tied to CEO Jensen Huang's alleged spy mistress",
+      "url": "https://www.dailymail.com/sciencetech/article-16326871/nvidia-chips-china-jensen-huang-alice-huang.html",
+      "source": "Dailymail.com",
+      "direct": false
+    },
+    {
+      "keyword": "trump media",
+      "ticker": "DJT",
+      "date_detected": "2026-11-28T20:50:33.399417",
+      "price_at_detection": 3.96,
+      "headline": "Trump Media Is Still Down 35% in a Month. Is $4 the Permanent Floor or a Hard Ceiling for DJT Stock?",
+      "url": "https://biztoc.com/x/d134ba7e60f0e3ad",
+      "source": "Biztoc.com",
+      "direct": false
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-11-28T20:50:33.399482",
+      "price_at_detection": null,
+      "headline": "If Australia wants to be a middle power, we have to stand up to the US",
+      "url": "https://www.abc.net.au/news/2026-11-28/trump-creates-tariff-chaos-but-australia-wont-push-back/107435236",
+      "source": "ABC News (AU)",
       "direct": false
     }
   ]
