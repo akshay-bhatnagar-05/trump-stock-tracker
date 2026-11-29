@@ -159,6 +159,36 @@
       "url": "https://www.abc.net.au/news/2026-11-28/trump-creates-tariff-chaos-but-australia-wont-push-back/107435236",
       "source": "ABC News (AU)",
       "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-11-29T21:14:31.197466",
+      "price_at_detection": 57.4,
+      "headline": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) \u2014 She says, \u201cArtificial,\u201d over and over again. Can someone please explain to her that it\u2019s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43771",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "trump media",
+      "ticker": "DJT",
+      "date_detected": "2026-11-29T21:14:31.347229",
+      "price_at_detection": 3.96,
+      "headline": "Trump Media\u2019s Bitcoin counts for just 53 cents on the dollar under its debt agreement",
+      "url": "https://cryptoslate.com/trump-media-bitcoin-collateral-bond-repayment/",
+      "source": "CryptoSlate",
+      "direct": false
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-11-29T21:14:31.515605",
+      "price_at_detection": 150.49,
+      "headline": "Jensen Huang faces Congress after Trump \u2018made the deal\u2019 to restore him. Nvidia gave $25 million to his ballroom",
+      "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
+      "source": "Fortune",
+      "direct": false
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:50:33.520458",
+  "generatedAt": "2026-11-29T21:14:31.959869",
   "directMentions": [
     {
       "source": "truth_social",
@@ -12,28 +12,20 @@
   ],
   "indirectMentions": [
     {
-      "source": "Dailymail.com",
+      "source": "CryptoSlate",
       "time": "just now",
-      "headline": "Nvidia's most powerful computer chips discovered at Chinese facility tied to CEO Jensen Huang's alleged spy mistress",
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "url": "https://www.dailymail.com/sciencetech/article-16326871/nvidia-chips-china-jensen-huang-alice-huang.html"
-    },
-    {
-      "source": "Biztoc.com",
-      "time": "just now",
-      "headline": "Trump Media Is Still Down 35% in a Month. Is $4 the Permanent Floor or a Hard Ceiling for DJT Stock?",
+      "headline": "Trump Media\u2019s Bitcoin counts for just 53 cents on the dollar under its debt agreement",
       "ticker": "DJT",
       "keyword": "trump media",
-      "url": "https://biztoc.com/x/d134ba7e60f0e3ad"
+      "url": "https://cryptoslate.com/trump-media-bitcoin-collateral-bond-repayment/"
     },
     {
-      "source": "ABC News (AU)",
+      "source": "Fortune",
       "time": "just now",
-      "headline": "If Australia wants to be a middle power, we have to stand up to the US",
-      "ticker": null,
-      "keyword": "tariff",
-      "url": "https://www.abc.net.au/news/2026-11-28/trump-creates-tariff-chaos-but-australia-wont-push-back/107435236"
+      "headline": "Jensen Huang faces Congress after Trump \u2018made the deal\u2019 to restore him. Nvidia gave $25 million to his ballroom",
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/"
     }
   ],
   "tracked": [
@@ -42,41 +34,62 @@
       "keyword": "nvidia",
       "at": 149.3,
       "now": 150.49,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 54.47,
       "now": 57.4,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.65,
       "now": 3.96,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 149.3,
       "now": 150.49,
-      "days": 1
+      "days": 2
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.65,
       "now": 3.96,
-      "days": 1
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 54.47,
       "now": 57.4,
+      "days": 2
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 150.49,
+      "now": 150.49,
+      "days": 1
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 57.4,
+      "now": 57.4,
+      "days": 1
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 57.4,
+      "now": 57.4,
       "days": 1
     },
     {
@@ -84,27 +97,20 @@
       "keyword": "nvidia",
       "at": 150.49,
       "now": 150.49,
-      "days": 0
+      "days": 1
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 3.96,
+      "now": 3.96,
+      "days": 1
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.4,
       "now": 57.4,
-      "days": 0
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 57.4,
-      "now": 57.4,
-      "days": 0
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 150.49,
-      "now": 150.49,
       "days": 0
     },
     {
@@ -112,6 +118,13 @@
       "keyword": "trump media",
       "at": 3.96,
       "now": 3.96,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 150.49,
+      "now": 150.49,
       "days": 0
     }
   ]
