@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:14:31.959869",
+  "generatedAt": "2026-12-01T03:44:00.591858",
   "directMentions": [
     {
       "source": "truth_social",
@@ -12,119 +12,98 @@
   ],
   "indirectMentions": [
     {
-      "source": "CryptoSlate",
+      "source": "WSLS 10",
       "time": "just now",
-      "headline": "Trump Media\u2019s Bitcoin counts for just 53 cents on the dollar under its debt agreement",
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "url": "https://cryptoslate.com/trump-media-bitcoin-collateral-bond-repayment/"
-    },
-    {
-      "source": "Fortune",
-      "time": "just now",
-      "headline": "Jensen Huang faces Congress after Trump \u2018made the deal\u2019 to restore him. Nvidia gave $25 million to his ballroom",
+      "headline": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
       "ticker": "NVDA",
       "keyword": "nvidia",
-      "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/"
+      "url": "https://www.wsls.com/business/2026/11/29/white-house-downplays-security-risk-of-jensen-huangs-affair-as-the-nvidia-ceo-heads-to-capitol-hill/"
+    },
+    {
+      "source": "Dailymail.com",
+      "time": "just now",
+      "headline": "Millions of American children are missing out on free money from generous billionaire... here's how to apply",
+      "ticker": "DELL",
+      "keyword": "dell",
+      "url": "https://www.dailymail.com/news/article-16331759/Millions-American-children-free-money-generous-billionaire-Michael-Dell.html"
     }
   ],
   "tracked": [
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
-      "at": 149.3,
-      "now": 150.49,
+      "at": 150.49,
+      "now": 152.55,
       "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
-      "at": 54.47,
-      "now": 57.4,
+      "at": 57.4,
+      "now": 59.2,
       "days": 3
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.65,
-      "now": 3.96,
-      "days": 3
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 149.3,
-      "now": 150.49,
-      "days": 2
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.65,
-      "now": 3.96,
-      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
-      "at": 54.47,
-      "now": 57.4,
+      "at": 57.4,
+      "now": 59.2,
       "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 150.49,
-      "now": 150.49,
-      "days": 1
+      "now": 152.55,
+      "days": 2
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 3.96,
+      "now": 4.1,
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.4,
-      "now": 57.4,
-      "days": 1
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 57.4,
-      "now": 57.4,
-      "days": 1
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 150.49,
-      "now": 150.49,
+      "now": 59.2,
       "days": 1
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.96,
-      "now": 3.96,
+      "now": 4.1,
       "days": 1
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 57.4,
-      "now": 57.4,
-      "days": 0
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.96,
-      "now": 3.96,
-      "days": 0
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 150.49,
-      "now": 150.49,
+      "now": 152.55,
+      "days": 1
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 59.2,
+      "now": 59.2,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 152.55,
+      "now": 152.55,
+      "days": 0
+    },
+    {
+      "ticker": "DELL",
+      "keyword": "dell",
+      "at": 328.4,
+      "now": 328.4,
       "days": 0
     }
   ]

@@ -3,96 +3,6 @@
     {
       "keyword": "nvidia",
       "ticker": "NVDA",
-      "date_detected": "2026-11-25T22:21:33.723363",
-      "price_at_detection": 149.3,
-      "headline": "Congratulations to NVIDIA on having made, what I consider to be, an absolutely GREAT decision! President DONALD J. TRUMP",
-      "url": "https://www.trumpstruth.org/statuses/43715",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "critical minerals",
-      "ticker": null,
-      "date_detected": "2026-11-25T22:21:33.723571",
-      "price_at_detection": null,
-      "headline": "Why Trump's Flagship Lithium Project Now Costs 31% More Than Planned",
-      "url": "https://oilprice.com/Metals/Commodities/Why-Trumps-Flagship-Lithium-Project-Now-Costs-31-More-Than-Planned.html",
-      "source": "OilPrice.com",
-      "direct": false
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
-      "date_detected": "2026-11-25T22:21:33.842071",
-      "price_at_detection": 54.47,
-      "headline": "Drops for Nvidia, Anthropic and other AI stocks drag the markets back down",
-      "url": "https://www.cbc.ca/news/business/stock-market-latest-nvidia-anthropic-ai-stocks-9.7434596",
-      "source": "CBC News",
-      "direct": false
-    },
-    {
-      "keyword": "trump media",
-      "ticker": "DJT",
-      "date_detected": "2026-11-25T22:21:33.922147",
-      "price_at_detection": 3.65,
-      "headline": "Court goes after secret White House talks as Trump faces 'insider trading' claims",
-      "url": "https://www.rawstory.com/white-house-communications-trump/",
-      "source": "Raw Story",
-      "direct": false
-    },
-    {
-      "keyword": "tariff",
-      "ticker": null,
-      "date_detected": "2026-11-25T22:21:33.922162",
-      "price_at_detection": null,
-      "headline": "How tariffs, fuel and fertilizer costs are squeezing the U.S.'s biggest apple region",
-      "url": "https://www.npr.org/sections/the-picture-show/2026/11/24/g-s1-154620/how-high-costs-are-squeezing-apple-producers",
-      "source": "NPR",
-      "direct": false
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
-      "date_detected": "2026-11-26T22:13:34.307019",
-      "price_at_detection": 149.3,
-      "headline": "Congratulations to NVIDIA on having made, what I consider to be, an absolutely GREAT decision! President DONALD J. TRUMP",
-      "url": "https://www.trumpstruth.org/statuses/43715",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "tariff",
-      "ticker": null,
-      "date_detected": "2026-11-26T22:13:34.307160",
-      "price_at_detection": null,
-      "headline": "WATCH: Trump confirms new tariff schedule authorized by 1974 law",
-      "url": "https://www.wnd.com/2026/11/watch-trump-confirms-new-tariff-schedule-authorized-1974/",
-      "source": "Wnd.com",
-      "direct": false
-    },
-    {
-      "keyword": "trump media",
-      "ticker": "DJT",
-      "date_detected": "2026-11-26T22:13:34.436278",
-      "price_at_detection": 3.65,
-      "headline": "EXCLUSIVE: Trump Aide Natalie Harp Named in New Discovery Order Over Prez\u2019s Truth Social Deal",
-      "url": "https://radaronline.com/p/trump-aide-natalie-harp-named-in-new-discovery-order-truth-social-deal/",
-      "source": "Radaronline.com",
-      "direct": false
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
-      "date_detected": "2026-11-26T22:13:34.596062",
-      "price_at_detection": 54.47,
-      "headline": "Vance says he was told Huang was not under investigation | CNN Politics",
-      "url": "https://www.cnn.com/2026/11/25/politics/vance-jensen-huang-investigation",
-      "source": "CNN",
-      "direct": false
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
       "date_detected": "2026-11-27T21:53:34.776571",
       "price_at_detection": 150.49,
       "headline": "Congratulations to NVIDIA on having made, what I consider to be, an absolutely GREAT decision! President DONALD J. TRUMP",
@@ -188,6 +98,36 @@
       "headline": "Jensen Huang faces Congress after Trump \u2018made the deal\u2019 to restore him. Nvidia gave $25 million to his ballroom",
       "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
       "source": "Fortune",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-01T03:44:00.100186",
+      "price_at_detection": 59.2,
+      "headline": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) \u2014 She says, \u201cArtificial,\u201d over and over again. Can someone please explain to her that it\u2019s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43771",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-01T03:44:00.240230",
+      "price_at_detection": 152.55,
+      "headline": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+      "url": "https://www.wsls.com/business/2026/11/29/white-house-downplays-security-risk-of-jensen-huangs-affair-as-the-nvidia-ceo-heads-to-capitol-hill/",
+      "source": "WSLS 10",
+      "direct": false
+    },
+    {
+      "keyword": "dell",
+      "ticker": "DELL",
+      "date_detected": "2026-12-01T03:44:00.359667",
+      "price_at_detection": 328.4,
+      "headline": "Millions of American children are missing out on free money from generous billionaire... here's how to apply",
+      "url": "https://www.dailymail.com/news/article-16331759/Millions-American-children-free-money-generous-billionaire-Michael-Dell.html",
+      "source": "Dailymail.com",
       "direct": false
     }
   ]
