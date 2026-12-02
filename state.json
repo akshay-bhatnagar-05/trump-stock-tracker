@@ -1,36 +1,6 @@
 {
   "mentions": [
     {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
-      "date_detected": "2026-11-27T21:53:34.776571",
-      "price_at_detection": 150.49,
-      "headline": "Congratulations to NVIDIA on having made, what I consider to be, an absolutely GREAT decision! President DONALD J. TRUMP",
-      "url": "https://www.trumpstruth.org/statuses/43715",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
-      "date_detected": "2026-11-27T21:53:35.150935",
-      "price_at_detection": 57.4,
-      "headline": "Intel Agencies Pushed USAID To Partner With Censorship NGO That Targeted Daily Caller, Other Conservative And Independent Outlets",
-      "url": "https://dailycaller.com/2026/11/26/usaid-censorship-ngo-targeted-conservative-outlets/",
-      "source": "The Daily Caller",
-      "direct": false
-    },
-    {
-      "keyword": "tariff",
-      "ticker": null,
-      "date_detected": "2026-11-27T21:53:35.151199",
-      "price_at_detection": null,
-      "headline": "Trump's fresh tariff threats: Seafood exports in a squeeze, rice unscathed",
-      "url": "https://www.business-standard.com/economy/news/trump-s-fresh-tariff-threats-seafood-exports-in-a-squeeze-rice-unscathed-126112601365_1.html",
-      "source": "Business Standard",
-      "direct": false
-    },
-    {
       "keyword": "intel",
       "ticker": "INTC",
       "date_detected": "2026-11-28T20:50:33.162405",
@@ -128,6 +98,56 @@
       "headline": "Millions of American children are missing out on free money from generous billionaire... here's how to apply",
       "url": "https://www.dailymail.com/news/article-16331759/Millions-American-children-free-money-generous-billionaire-Michael-Dell.html",
       "source": "Dailymail.com",
+      "direct": false
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-02T11:42:19.862679",
+      "price_at_detection": null,
+      "headline": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories , Industrial Plants, and Businesses are opening up at record numbers and speed because these foreign companies and countries don\u2019t want to pay the Tariffs that I imposed on them. They are instead spending TRILLIONS OF DOLLARS in our Country in order to make their product here so that they don\u2019t have to pay Tariffs at the gate. Once their plant opens, THERE WILL BE NO TARIFF ON THEM. They won\u2019t be stealing our jobs and companies anymore, like has gone on for the past 40 years. Every country was ripping us off, and charging Tariffs at very high, even unsustainable, levels. For years the U.S.A. was said to be run by \u201cSTUPID\u201d people. The whole World was \u201ckilling\u201d us with Tariffs, and worse. There was a FLIGHT OF JOBS out of the U.SA. Entire industries were being depleted and destroyed - BUT NOT ANYMORE, the exact opposite is happening! Jobs and businesses are coming back, IN RECORD NUMBERS. OUR COUNTRIES FINANCIAL AND JOBS NUMBERS ARE THE BEST EVER, ALL BECAUSE OF TARIFFS, AND ME. Once these leaders\u2019 businesses open, immediately after the facilities are built, there will be no Tariffs on those products made in the U.S.A. They willcompletely disappear. Also, the mere threat of Tariffs are vital for negotiating with foreign countries on subjects unrelated to trade - LIKE WAR AND PEACE. I have settled 8 Wars, 5 of which were due to the mere mention of Tariffs. Don\u2019t let the dummies fool you with their ridiculous anti-Tariff talk. It\u2019s just the way it is and, OUR COUNTRY IS RESPECTED AGAIN, RESPECTED LIKE NEVER BEFORE!President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43792",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-02T11:42:20.872614",
+      "price_at_detection": 62.54,
+      "headline": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) \u2014 She says, \u201cArtificial,\u201d over and over again. Can someone please explain to her that it\u2019s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43771",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-02T11:42:21.086009",
+      "price_at_detection": 156.67,
+      "headline": "Congress turns up heat as Huang heads to the Hill with questions swirling over Trump's Nvidia assurances",
+      "url": "https://www.foxnews.com/politics/congress-turns-up-heat-huang-heads-hill-questions-swirling-over-trumps-nvidia-assurances",
+      "source": "Fox News",
+      "direct": false
+    },
+    {
+      "keyword": "trump media",
+      "ticker": "DJT",
+      "date_detected": "2026-12-02T11:42:21.281993",
+      "price_at_detection": 4.725,
+      "headline": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+      "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales",
+      "source": "Cointelegraph",
+      "direct": false
+    },
+    {
+      "keyword": "dell",
+      "ticker": "DELL",
+      "date_detected": "2026-12-02T11:42:21.483933",
+      "price_at_detection": 353.01,
+      "headline": "Michael Dell put $250 in 25 million kids\u2019 Trump accounts. More than 90% of parents haven\u2019t claimed it",
+      "url": "https://fortune.com/2026/12/01/michael-dell-250-25-million-kids-trump-accounts-90-parents-claim/",
+      "source": "Fortune",
       "direct": false
     }
   ]

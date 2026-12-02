@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-01T03:44:00.591858",
+  "generatedAt": "2026-12-02T11:42:21.951573",
   "directMentions": [
+    {
+      "source": "truth_social",
+      "time": "just now",
+      "headline": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories , Industrial Plants, and Businesses are opening up at record numbers and speed because these foreign companies and countries don\u2019t want to pay the Tariffs that I imposed on them. They are instead spending TRILLIONS OF DOLLARS in our Country in order to make their product here so that they don\u2019t have to pay Tariffs at the gate. Once their plant opens, THERE WILL BE NO TARIFF ON THEM. They won\u2019t be stealing our jobs and companies anymore, like has gone on for the past 40 years. Every country was ripping us off, and charging Tariffs at very high, even unsustainable, levels. For years the U.S.A. was said to be run by \u201cSTUPID\u201d people. The whole World was \u201ckilling\u201d us with Tariffs, and worse. There was a FLIGHT OF JOBS out of the U.SA. Entire industries were being depleted and destroyed - BUT NOT ANYMORE, the exact opposite is happening! Jobs and businesses are coming back, IN RECORD NUMBERS. OUR COUNTRIES FINANCIAL AND JOBS NUMBERS ARE THE BEST EVER, ALL BECAUSE OF TARIFFS, AND ME. Once these leaders\u2019 businesses open, immediately after the facilities are built, there will be no Tariffs on those products made in the U.S.A. They willcompletely disappear. Also, the mere threat of Tariffs are vital for negotiating with foreign countries on subjects unrelated to trade - LIKE WAR AND PEACE. I have settled 8 Wars, 5 of which were due to the mere mention of Tariffs. Don\u2019t let the dummies fool you with their ridiculous anti-Tariff talk. It\u2019s just the way it is and, OUR COUNTRY IS RESPECTED AGAIN, RESPECTED LIKE NEVER BEFORE!President DONALD J. TRUMP",
+      "ticker": null,
+      "keyword": "tariff",
+      "url": "https://www.trumpstruth.org/statuses/43792"
+    },
     {
       "source": "truth_social",
       "time": "just now",
@@ -12,98 +20,120 @@
   ],
   "indirectMentions": [
     {
-      "source": "WSLS 10",
+      "source": "Fox News",
       "time": "just now",
-      "headline": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+      "headline": "Congress turns up heat as Huang heads to the Hill with questions swirling over Trump's Nvidia assurances",
       "ticker": "NVDA",
       "keyword": "nvidia",
-      "url": "https://www.wsls.com/business/2026/11/29/white-house-downplays-security-risk-of-jensen-huangs-affair-as-the-nvidia-ceo-heads-to-capitol-hill/"
+      "url": "https://www.foxnews.com/politics/congress-turns-up-heat-huang-heads-hill-questions-swirling-over-trumps-nvidia-assurances"
     },
     {
-      "source": "Dailymail.com",
+      "source": "Cointelegraph",
       "time": "just now",
-      "headline": "Millions of American children are missing out on free money from generous billionaire... here's how to apply",
+      "headline": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales"
+    },
+    {
+      "source": "Fortune",
+      "time": "just now",
+      "headline": "Michael Dell put $250 in 25 million kids\u2019 Trump accounts. More than 90% of parents haven\u2019t claimed it",
       "ticker": "DELL",
       "keyword": "dell",
-      "url": "https://www.dailymail.com/news/article-16331759/Millions-American-children-free-money-generous-billionaire-Michael-Dell.html"
+      "url": "https://fortune.com/2026/12/01/michael-dell-250-25-million-kids-trump-accounts-90-parents-claim/"
     }
   ],
   "tracked": [
     {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 57.4,
+      "now": 62.54,
+      "days": 3
+    },
+    {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 150.49,
-      "now": 152.55,
+      "now": 156.67,
+      "days": 3
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 3.96,
+      "now": 4.725,
       "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.4,
-      "now": 59.2,
-      "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 57.4,
-      "now": 59.2,
-      "days": 2
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 150.49,
-      "now": 152.55,
+      "now": 62.54,
       "days": 2
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.96,
-      "now": 4.1,
+      "now": 4.725,
       "days": 2
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 57.4,
-      "now": 59.2,
-      "days": 1
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.96,
-      "now": 4.1,
-      "days": 1
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 150.49,
-      "now": 152.55,
-      "days": 1
+      "now": 156.67,
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 59.2,
-      "now": 59.2,
-      "days": 0
+      "now": 62.54,
+      "days": 1
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 152.55,
-      "now": 152.55,
-      "days": 0
+      "now": 156.67,
+      "days": 1
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 328.4,
-      "now": 328.4,
+      "now": 353.01,
+      "days": 1
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 62.54,
+      "now": 62.54,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 156.67,
+      "now": 156.67,
+      "days": 0
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 4.725,
+      "now": 4.725,
+      "days": 0
+    },
+    {
+      "ticker": "DELL",
+      "keyword": "dell",
+      "at": 353.01,
+      "now": 353.01,
       "days": 0
     }
   ]
