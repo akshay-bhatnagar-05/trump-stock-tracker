@@ -3,46 +3,6 @@
     {
       "keyword": "intel",
       "ticker": "INTC",
-      "date_detected": "2026-11-28T20:50:33.162405",
-      "price_at_detection": 57.4,
-      "headline": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) \u2014 She says, \u201cArtificial,\u201d over and over again. Can someone please explain to her that it\u2019s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "url": "https://www.trumpstruth.org/statuses/43771",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
-      "date_detected": "2026-11-28T20:50:33.291668",
-      "price_at_detection": 150.49,
-      "headline": "Nvidia's most powerful computer chips discovered at Chinese facility tied to CEO Jensen Huang's alleged spy mistress",
-      "url": "https://www.dailymail.com/sciencetech/article-16326871/nvidia-chips-china-jensen-huang-alice-huang.html",
-      "source": "Dailymail.com",
-      "direct": false
-    },
-    {
-      "keyword": "trump media",
-      "ticker": "DJT",
-      "date_detected": "2026-11-28T20:50:33.399417",
-      "price_at_detection": 3.96,
-      "headline": "Trump Media Is Still Down 35% in a Month. Is $4 the Permanent Floor or a Hard Ceiling for DJT Stock?",
-      "url": "https://biztoc.com/x/d134ba7e60f0e3ad",
-      "source": "Biztoc.com",
-      "direct": false
-    },
-    {
-      "keyword": "tariff",
-      "ticker": null,
-      "date_detected": "2026-11-28T20:50:33.399482",
-      "price_at_detection": null,
-      "headline": "If Australia wants to be a middle power, we have to stand up to the US",
-      "url": "https://www.abc.net.au/news/2026-11-28/trump-creates-tariff-chaos-but-australia-wont-push-back/107435236",
-      "source": "ABC News (AU)",
-      "direct": false
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
       "date_detected": "2026-11-29T21:14:31.197466",
       "price_at_detection": 57.4,
       "headline": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) \u2014 She says, \u201cArtificial,\u201d over and over again. Can someone please explain to her that it\u2019s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP",
@@ -148,6 +108,36 @@
       "headline": "Michael Dell put $250 in 25 million kids\u2019 Trump accounts. More than 90% of parents haven\u2019t claimed it",
       "url": "https://fortune.com/2026/12/01/michael-dell-250-25-million-kids-trump-accounts-90-parents-claim/",
       "source": "Fortune",
+      "direct": false
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-03T15:46:45.994133",
+      "price_at_detection": null,
+      "headline": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories , Industrial Plants, and Businesses are opening up at record numbers and speed because these foreign companies and countries don\u2019t want to pay the Tariffs that I imposed on them. They are instead spending TRILLIONS OF DOLLARS in our Country in order to make their product here so that they don\u2019t have to pay Tariffs at the gate. Once their plant opens, THERE WILL BE NO TARIFF ON THEM. They won\u2019t be stealing our jobs and companies anymore, like has gone on for the past 40 years. Every country was ripping us off, and charging Tariffs at very high, even unsustainable, levels. For years the U.S.A. was said to be run by \u201cSTUPID\u201d people. The whole World was \u201ckilling\u201d us with Tariffs, and worse. There was a FLIGHT OF JOBS out of the U.SA. Entire industries were being depleted and destroyed - BUT NOT ANYMORE, the exact opposite is happening! Jobs and businesses are coming back, IN RECORD NUMBERS. OUR COUNTRIES FINANCIAL AND JOBS NUMBERS ARE THE BEST EVER, ALL BECAUSE OF TARIFFS, AND ME. Once these leaders\u2019 businesses open, immediately after the facilities are built, there will be no Tariffs on those products made in the U.S.A. They willcompletely disappear. Also, the mere threat of Tariffs are vital for negotiating with foreign countries on subjects unrelated to trade - LIKE WAR AND PEACE. I have settled 8 Wars, 5 of which were due to the mere mention of Tariffs. Don\u2019t let the dummies fool you with their ridiculous anti-Tariff talk. It\u2019s just the way it is and, OUR COUNTRY IS RESPECTED AGAIN, RESPECTED LIKE NEVER BEFORE!President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43792",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-03T15:46:46.295995",
+      "price_at_detection": 62.22,
+      "headline": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) \u2014 She says, \u201cArtificial,\u201d over and over again. Can someone please explain to her that it\u2019s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43771",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-03T15:46:46.408296",
+      "price_at_detection": 148.17,
+      "headline": "JD Vance\u2019s Role in the Nvidia Affair Revealed in Closed Door Testimony",
+      "url": "https://talkingpointsmemo.com/news/jd-vances-role-in-the-nvidia-affair-revealed-in-closed-door-testimony",
+      "source": "TPM",
       "direct": false
     }
   ]

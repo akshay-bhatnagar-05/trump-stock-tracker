@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:42:21.951573",
+  "generatedAt": "2026-12-03T15:46:46.695025",
   "directMentions": [
     {
       "source": "truth_social",
@@ -20,28 +20,12 @@
   ],
   "indirectMentions": [
     {
-      "source": "Fox News",
+      "source": "TPM",
       "time": "just now",
-      "headline": "Congress turns up heat as Huang heads to the Hill with questions swirling over Trump's Nvidia assurances",
+      "headline": "JD Vance\u2019s Role in the Nvidia Affair Revealed in Closed Door Testimony",
       "ticker": "NVDA",
       "keyword": "nvidia",
-      "url": "https://www.foxnews.com/politics/congress-turns-up-heat-huang-heads-hill-questions-swirling-over-trumps-nvidia-assurances"
-    },
-    {
-      "source": "Cointelegraph",
-      "time": "just now",
-      "headline": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales"
-    },
-    {
-      "source": "Fortune",
-      "time": "just now",
-      "headline": "Michael Dell put $250 in 25 million kids\u2019 Trump accounts. More than 90% of parents haven\u2019t claimed it",
-      "ticker": "DELL",
-      "keyword": "dell",
-      "url": "https://fortune.com/2026/12/01/michael-dell-250-25-million-kids-trump-accounts-90-parents-claim/"
+      "url": "https://talkingpointsmemo.com/news/jd-vances-role-in-the-nvidia-affair-revealed-in-closed-door-testimony"
     }
   ],
   "tracked": [
@@ -49,91 +33,84 @@
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.4,
-      "now": 62.54,
-      "days": 3
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 150.49,
-      "now": 156.67,
+      "now": 62.22,
       "days": 3
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.96,
-      "now": 4.725,
+      "now": 4.225,
       "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 57.4,
-      "now": 62.54,
-      "days": 2
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.96,
-      "now": 4.725,
-      "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 150.49,
-      "now": 156.67,
-      "days": 2
+      "now": 148.17,
+      "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 59.2,
-      "now": 62.54,
-      "days": 1
+      "now": 62.22,
+      "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 152.55,
-      "now": 156.67,
-      "days": 1
+      "now": 148.17,
+      "days": 2
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 328.4,
-      "now": 353.01,
-      "days": 1
+      "now": 375.795,
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 62.54,
-      "now": 62.54,
-      "days": 0
+      "now": 62.22,
+      "days": 1
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 156.67,
-      "now": 156.67,
-      "days": 0
+      "now": 148.17,
+      "days": 1
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 4.725,
-      "now": 4.725,
-      "days": 0
+      "now": 4.225,
+      "days": 1
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 353.01,
-      "now": 353.01,
+      "now": 375.795,
+      "days": 1
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 62.22,
+      "now": 62.22,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 148.17,
+      "now": 148.17,
       "days": 0
     }
   ]
