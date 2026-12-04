@@ -3,36 +3,6 @@
     {
       "keyword": "intel",
       "ticker": "INTC",
-      "date_detected": "2026-11-29T21:14:31.197466",
-      "price_at_detection": 57.4,
-      "headline": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) \u2014 She says, \u201cArtificial,\u201d over and over again. Can someone please explain to her that it\u2019s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "url": "https://www.trumpstruth.org/statuses/43771",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "trump media",
-      "ticker": "DJT",
-      "date_detected": "2026-11-29T21:14:31.347229",
-      "price_at_detection": 3.96,
-      "headline": "Trump Media\u2019s Bitcoin counts for just 53 cents on the dollar under its debt agreement",
-      "url": "https://cryptoslate.com/trump-media-bitcoin-collateral-bond-repayment/",
-      "source": "CryptoSlate",
-      "direct": false
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
-      "date_detected": "2026-11-29T21:14:31.515605",
-      "price_at_detection": 150.49,
-      "headline": "Jensen Huang faces Congress after Trump \u2018made the deal\u2019 to restore him. Nvidia gave $25 million to his ballroom",
-      "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
-      "source": "Fortune",
-      "direct": false
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
       "date_detected": "2026-12-01T03:44:00.100186",
       "price_at_detection": 59.2,
       "headline": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) \u2014 She says, \u201cArtificial,\u201d over and over again. Can someone please explain to her that it\u2019s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP",
@@ -138,6 +108,66 @@
       "headline": "JD Vance\u2019s Role in the Nvidia Affair Revealed in Closed Door Testimony",
       "url": "https://talkingpointsmemo.com/news/jd-vances-role-in-the-nvidia-affair-revealed-in-closed-door-testimony",
       "source": "TPM",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-04T21:26:37.007495",
+      "price_at_detection": 58.51,
+      "headline": "Elizabeth \u201cPocahontas\u201d Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is really \u201cgrilling\u201d Jensen Huang at a Senate Banking Committee Hearing. Between her and Richard \u201cDa Nang Dick\u201d Blumenthal, who spent his entire political career falsely saying and certifying that he fought bravely in Vietnam, for years, and was a great \u201cWar Hero\u201d when, in fact, he was never even there \u2014 We have to all remember these sources of anger and vitriol being spewed out at Committee Meetings, and beyond! The investigation of NVIDIA and its leadership should be strong, tough, and concise, but then, if nothing important is found, Mr. Huang, the \u201cBabe Ruth\u201d of the very important Chip Industry, and through Chips, Super Intelligence, must be allowed to go and continue to develop what he does better than anyone in the World has ever done, and that\u2019s not even close! Chips far superior to the vaunted \u201cBlackwell\u201d are in the making, and he is well along on a path to completing this unthinkable innovation. There is no one close to comparable with Mr. Huang in that very different, complex, and competitive World and, whoever wins the SI Race, WINS! We are, right now, the Envy of the World but, just a few weeks ago, almost had a complete Market Collapse, not merely a NVIDIA \u201cfall\u201d which, by and of itself, would have been a disaster for our Country. I don\u2019t want to be presiding over a Financial Collapse of what is now, again, The Greatest Country anywhere in the World, and doing far better than any other Nation. I refuse to be the Late, Great, President Herbert Hoover! Tens of Trillions of Dollars are being invested in the U.S.A., A RECORD \u2014 Let\u2019s keep it that way! Congress should do its work, thoughtfully and tough, but if nothing is found, it should be ended, Jensen should be allowed to focus on growing NVIDIA, and they should continue to dominate China, and everyone else, in what has become the single most important weapon in the World today, A CHIP. Let\u2019s go back to my longtime Political Philosophy of, AMERICA FIRST and, importantly, MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43799",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-04T21:26:37.103679",
+      "price_at_detection": 138.81,
+      "headline": "Elizabeth \u201cPocahontas\u201d Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is really \u201cgrilling\u201d Jensen Huang at a Senate Banking Committee Hearing. Between her and Richard \u201cDa Nang Dick\u201d Blumenthal, who spent his entire political career falsely saying and certifying that he fought bravely in Vietnam, for years, and was a great \u201cWar Hero\u201d when, in fact, he was never even there \u2014 We have to all remember these sources of anger and vitriol being spewed out at Committee Meetings, and beyond! The investigation of NVIDIA and its leadership should be strong, tough, and concise, but then, if nothing important is found, Mr. Huang, the \u201cBabe Ruth\u201d of the very important Chip Industry, and through Chips, Super Intelligence, must be allowed to go and continue to develop what he does better than anyone in the World has ever done, and that\u2019s not even close! Chips far superior to the vaunted \u201cBlackwell\u201d are in the making, and he is well along on a path to completing this unthinkable innovation. There is no one close to comparable with Mr. Huang in that very different, complex, and competitive World and, whoever wins the SI Race, WINS! We are, right now, the Envy of the World but, just a few weeks ago, almost had a complete Market Collapse, not merely a NVIDIA \u201cfall\u201d which, by and of itself, would have been a disaster for our Country. I don\u2019t want to be presiding over a Financial Collapse of what is now, again, The Greatest Country anywhere in the World, and doing far better than any other Nation. I refuse to be the Late, Great, President Herbert Hoover! Tens of Trillions of Dollars are being invested in the U.S.A., A RECORD \u2014 Let\u2019s keep it that way! Congress should do its work, thoughtfully and tough, but if nothing is found, it should be ended, Jensen should be allowed to focus on growing NVIDIA, and they should continue to dominate China, and everyone else, in what has become the single most important weapon in the World today, A CHIP. Let\u2019s go back to my longtime Political Philosophy of, AMERICA FIRST and, importantly, MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43799",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-04T21:26:37.103853",
+      "price_at_detection": null,
+      "headline": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories , Industrial Plants, and Businesses are opening up at record numbers and speed because these foreign companies and countries don\u2019t want to pay the Tariffs that I imposed on them. They are instead spending TRILLIONS OF DOLLARS in our Country in order to make their product here so that they don\u2019t have to pay Tariffs at the gate. Once their plant opens, THERE WILL BE NO TARIFF ON THEM. They won\u2019t be stealing our jobs and companies anymore, like has gone on for the past 40 years. Every country was ripping us off, and charging Tariffs at very high, even unsustainable, levels. For years the U.S.A. was said to be run by \u201cSTUPID\u201d people. The whole World was \u201ckilling\u201d us with Tariffs, and worse. There was a FLIGHT OF JOBS out of the U.SA. Entire industries were being depleted and destroyed - BUT NOT ANYMORE, the exact opposite is happening! Jobs and businesses are coming back, IN RECORD NUMBERS. OUR COUNTRIES FINANCIAL AND JOBS NUMBERS ARE THE BEST EVER, ALL BECAUSE OF TARIFFS, AND ME. Once these leaders\u2019 businesses open, immediately after the facilities are built, there will be no Tariffs on those products made in the U.S.A. They willcompletely disappear. Also, the mere threat of Tariffs are vital for negotiating with foreign countries on subjects unrelated to trade - LIKE WAR AND PEACE. I have settled 8 Wars, 5 of which were due to the mere mention of Tariffs. Don\u2019t let the dummies fool you with their ridiculous anti-Tariff talk. It\u2019s just the way it is and, OUR COUNTRY IS RESPECTED AGAIN, RESPECTED LIKE NEVER BEFORE!President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43792",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "critical minerals",
+      "ticker": null,
+      "date_detected": "2026-12-04T21:26:37.104216",
+      "price_at_detection": null,
+      "headline": "Australia faces uphill battle to loosen China's critical minerals grip",
+      "url": "https://www.abc.net.au/news/2026-12-04/australia-us-critical-minerals-deal-one-year-high-costs-funding/107349190",
+      "source": "ABC News (AU)",
+      "direct": false
+    },
+    {
+      "keyword": "coinbase",
+      "ticker": "COIN",
+      "date_detected": "2026-12-04T21:26:37.190212",
+      "price_at_detection": 91.32,
+      "headline": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+      "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12",
+      "source": "Cointelegraph",
+      "direct": false
+    },
+    {
+      "keyword": "trump media",
+      "ticker": "DJT",
+      "date_detected": "2026-12-04T21:26:37.269540",
+      "price_at_detection": 3.94,
+      "headline": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+      "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12",
+      "source": "Cointelegraph",
       "direct": false
     }
   ]
