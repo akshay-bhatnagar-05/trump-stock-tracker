@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:26:37.557948",
+  "generatedAt": "2026-12-05T21:14:13.164402",
   "directMentions": [
     {
       "source": "truth_social",
@@ -28,93 +28,72 @@
   ],
   "indirectMentions": [
     {
-      "source": "ABC News (AU)",
+      "source": "Biztoc.com",
       "time": "just now",
-      "headline": "Australia faces uphill battle to loosen China's critical minerals grip",
-      "ticker": null,
-      "keyword": "critical minerals",
-      "url": "https://www.abc.net.au/news/2026-12-04/australia-us-critical-minerals-deal-one-year-high-costs-funding/107349190"
-    },
-    {
-      "source": "Cointelegraph",
-      "time": "just now",
-      "headline": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-      "ticker": "COIN",
-      "keyword": "coinbase",
-      "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12"
-    },
-    {
-      "source": "Cointelegraph",
-      "time": "just now",
-      "headline": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+      "headline": "Trump Media And Technology Group (DJT) Stock Trades At A Discount Despite A 92% Five Year Slide",
       "ticker": "DJT",
       "keyword": "trump media",
-      "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12"
+      "url": "https://biztoc.com/x/f202e334dafa499b"
+    },
+    {
+      "source": "Biztoc.com",
+      "time": "just now",
+      "headline": "Trump Tightened Rules on Chinese Critical Minerals in July. MP Materials Just Fell 6% as the Pentagon Reportedly Plans Waivers for Defense Contractors",
+      "ticker": "MP",
+      "keyword": "mp materials",
+      "url": "https://biztoc.com/x/846d6dafd90814a1"
+    },
+    {
+      "source": "Biztoc.com",
+      "time": "just now",
+      "headline": "Trump Tightened Rules on Chinese Critical Minerals in July. MP Materials Just Fell 6% as the Pentagon Reportedly Plans Waivers for Defense Contractors",
+      "ticker": null,
+      "keyword": "critical minerals",
+      "url": "https://biztoc.com/x/846d6dafd90814a1"
     }
   ],
   "tracked": [
     {
       "ticker": "INTC",
       "keyword": "intel",
-      "at": 59.2,
-      "now": 58.51,
-      "days": 3
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 152.55,
-      "now": 138.81,
-      "days": 3
-    },
-    {
-      "ticker": "DELL",
-      "keyword": "dell",
-      "at": 328.4,
-      "now": 355.17,
-      "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
       "at": 62.54,
       "now": 58.51,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 156.67,
       "now": 138.81,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 4.725,
       "now": 3.94,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 353.01,
       "now": 355.17,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 62.22,
       "now": 58.51,
-      "days": 1
+      "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 148.17,
       "now": 138.81,
-      "days": 1
+      "days": 2
     },
     {
       "ticker": "INTC",
@@ -142,6 +121,34 @@
       "keyword": "trump media",
       "at": 3.94,
       "now": 3.94,
+      "days": 0
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 58.51,
+      "now": 58.51,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 138.81,
+      "now": 138.81,
+      "days": 0
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 3.94,
+      "now": 3.94,
+      "days": 0
+    },
+    {
+      "ticker": "MP",
+      "keyword": "mp materials",
+      "at": 39.66,
+      "now": 39.66,
       "days": 0
     }
   ]

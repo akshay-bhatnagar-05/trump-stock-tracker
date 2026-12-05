@@ -1,36 +1,6 @@
 {
   "mentions": [
     {
-      "keyword": "intel",
-      "ticker": "INTC",
-      "date_detected": "2026-12-01T03:44:00.100186",
-      "price_at_detection": 59.2,
-      "headline": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) \u2014 She says, \u201cArtificial,\u201d over and over again. Can someone please explain to her that it\u2019s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "url": "https://www.trumpstruth.org/statuses/43771",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
-      "date_detected": "2026-12-01T03:44:00.240230",
-      "price_at_detection": 152.55,
-      "headline": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
-      "url": "https://www.wsls.com/business/2026/11/29/white-house-downplays-security-risk-of-jensen-huangs-affair-as-the-nvidia-ceo-heads-to-capitol-hill/",
-      "source": "WSLS 10",
-      "direct": false
-    },
-    {
-      "keyword": "dell",
-      "ticker": "DELL",
-      "date_detected": "2026-12-01T03:44:00.359667",
-      "price_at_detection": 328.4,
-      "headline": "Millions of American children are missing out on free money from generous billionaire... here's how to apply",
-      "url": "https://www.dailymail.com/news/article-16331759/Millions-American-children-free-money-generous-billionaire-Michael-Dell.html",
-      "source": "Dailymail.com",
-      "direct": false
-    },
-    {
       "keyword": "tariff",
       "ticker": null,
       "date_detected": "2026-12-02T11:42:19.862679",
@@ -168,6 +138,66 @@
       "headline": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
       "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12",
       "source": "Cointelegraph",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-05T21:14:12.446584",
+      "price_at_detection": 58.51,
+      "headline": "Elizabeth \u201cPocahontas\u201d Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is really \u201cgrilling\u201d Jensen Huang at a Senate Banking Committee Hearing. Between her and Richard \u201cDa Nang Dick\u201d Blumenthal, who spent his entire political career falsely saying and certifying that he fought bravely in Vietnam, for years, and was a great \u201cWar Hero\u201d when, in fact, he was never even there \u2014 We have to all remember these sources of anger and vitriol being spewed out at Committee Meetings, and beyond! The investigation of NVIDIA and its leadership should be strong, tough, and concise, but then, if nothing important is found, Mr. Huang, the \u201cBabe Ruth\u201d of the very important Chip Industry, and through Chips, Super Intelligence, must be allowed to go and continue to develop what he does better than anyone in the World has ever done, and that\u2019s not even close! Chips far superior to the vaunted \u201cBlackwell\u201d are in the making, and he is well along on a path to completing this unthinkable innovation. There is no one close to comparable with Mr. Huang in that very different, complex, and competitive World and, whoever wins the SI Race, WINS! We are, right now, the Envy of the World but, just a few weeks ago, almost had a complete Market Collapse, not merely a NVIDIA \u201cfall\u201d which, by and of itself, would have been a disaster for our Country. I don\u2019t want to be presiding over a Financial Collapse of what is now, again, The Greatest Country anywhere in the World, and doing far better than any other Nation. I refuse to be the Late, Great, President Herbert Hoover! Tens of Trillions of Dollars are being invested in the U.S.A., A RECORD \u2014 Let\u2019s keep it that way! Congress should do its work, thoughtfully and tough, but if nothing is found, it should be ended, Jensen should be allowed to focus on growing NVIDIA, and they should continue to dominate China, and everyone else, in what has become the single most important weapon in the World today, A CHIP. Let\u2019s go back to my longtime Political Philosophy of, AMERICA FIRST and, importantly, MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43799",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-05T21:14:12.563605",
+      "price_at_detection": 138.81,
+      "headline": "Elizabeth \u201cPocahontas\u201d Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is really \u201cgrilling\u201d Jensen Huang at a Senate Banking Committee Hearing. Between her and Richard \u201cDa Nang Dick\u201d Blumenthal, who spent his entire political career falsely saying and certifying that he fought bravely in Vietnam, for years, and was a great \u201cWar Hero\u201d when, in fact, he was never even there \u2014 We have to all remember these sources of anger and vitriol being spewed out at Committee Meetings, and beyond! The investigation of NVIDIA and its leadership should be strong, tough, and concise, but then, if nothing important is found, Mr. Huang, the \u201cBabe Ruth\u201d of the very important Chip Industry, and through Chips, Super Intelligence, must be allowed to go and continue to develop what he does better than anyone in the World has ever done, and that\u2019s not even close! Chips far superior to the vaunted \u201cBlackwell\u201d are in the making, and he is well along on a path to completing this unthinkable innovation. There is no one close to comparable with Mr. Huang in that very different, complex, and competitive World and, whoever wins the SI Race, WINS! We are, right now, the Envy of the World but, just a few weeks ago, almost had a complete Market Collapse, not merely a NVIDIA \u201cfall\u201d which, by and of itself, would have been a disaster for our Country. I don\u2019t want to be presiding over a Financial Collapse of what is now, again, The Greatest Country anywhere in the World, and doing far better than any other Nation. I refuse to be the Late, Great, President Herbert Hoover! Tens of Trillions of Dollars are being invested in the U.S.A., A RECORD \u2014 Let\u2019s keep it that way! Congress should do its work, thoughtfully and tough, but if nothing is found, it should be ended, Jensen should be allowed to focus on growing NVIDIA, and they should continue to dominate China, and everyone else, in what has become the single most important weapon in the World today, A CHIP. Let\u2019s go back to my longtime Political Philosophy of, AMERICA FIRST and, importantly, MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43799",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-05T21:14:12.563838",
+      "price_at_detection": null,
+      "headline": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories , Industrial Plants, and Businesses are opening up at record numbers and speed because these foreign companies and countries don\u2019t want to pay the Tariffs that I imposed on them. They are instead spending TRILLIONS OF DOLLARS in our Country in order to make their product here so that they don\u2019t have to pay Tariffs at the gate. Once their plant opens, THERE WILL BE NO TARIFF ON THEM. They won\u2019t be stealing our jobs and companies anymore, like has gone on for the past 40 years. Every country was ripping us off, and charging Tariffs at very high, even unsustainable, levels. For years the U.S.A. was said to be run by \u201cSTUPID\u201d people. The whole World was \u201ckilling\u201d us with Tariffs, and worse. There was a FLIGHT OF JOBS out of the U.SA. Entire industries were being depleted and destroyed - BUT NOT ANYMORE, the exact opposite is happening! Jobs and businesses are coming back, IN RECORD NUMBERS. OUR COUNTRIES FINANCIAL AND JOBS NUMBERS ARE THE BEST EVER, ALL BECAUSE OF TARIFFS, AND ME. Once these leaders\u2019 businesses open, immediately after the facilities are built, there will be no Tariffs on those products made in the U.S.A. They willcompletely disappear. Also, the mere threat of Tariffs are vital for negotiating with foreign countries on subjects unrelated to trade - LIKE WAR AND PEACE. I have settled 8 Wars, 5 of which were due to the mere mention of Tariffs. Don\u2019t let the dummies fool you with their ridiculous anti-Tariff talk. It\u2019s just the way it is and, OUR COUNTRY IS RESPECTED AGAIN, RESPECTED LIKE NEVER BEFORE!President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43792",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "trump media",
+      "ticker": "DJT",
+      "date_detected": "2026-12-05T21:14:12.694977",
+      "price_at_detection": 3.94,
+      "headline": "Trump Media And Technology Group (DJT) Stock Trades At A Discount Despite A 92% Five Year Slide",
+      "url": "https://biztoc.com/x/f202e334dafa499b",
+      "source": "Biztoc.com",
+      "direct": false
+    },
+    {
+      "keyword": "mp materials",
+      "ticker": "MP",
+      "date_detected": "2026-12-05T21:14:12.793181",
+      "price_at_detection": 39.66,
+      "headline": "Trump Tightened Rules on Chinese Critical Minerals in July. MP Materials Just Fell 6% as the Pentagon Reportedly Plans Waivers for Defense Contractors",
+      "url": "https://biztoc.com/x/846d6dafd90814a1",
+      "source": "Biztoc.com",
+      "direct": false
+    },
+    {
+      "keyword": "critical minerals",
+      "ticker": null,
+      "date_detected": "2026-12-05T21:14:12.793196",
+      "price_at_detection": null,
+      "headline": "Trump Tightened Rules on Chinese Critical Minerals in July. MP Materials Just Fell 6% as the Pentagon Reportedly Plans Waivers for Defense Contractors",
+      "url": "https://biztoc.com/x/846d6dafd90814a1",
+      "source": "Biztoc.com",
       "direct": false
     }
   ]
