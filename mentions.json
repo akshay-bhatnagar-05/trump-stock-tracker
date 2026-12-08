@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-08T02:53:46.277431",
+  "generatedAt": "2026-12-08T23:59:35.757980",
   "directMentions": [],
   "indirectMentions": [
     {
-      "source": "BBC News",
+      "source": "Breitbart News",
       "time": "just now",
-      "headline": "The cult of the tech founder",
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "url": "https://www.bbc.co.uk/programmes/p0prkkf3"
+      "headline": "Breitbart Business Digest: How to Build the Perfect Tariff",
+      "ticker": null,
+      "keyword": "tariff",
+      "url": "https://www.breitbart.com/economy/2026/12/07/breitbart-business-digest-how-to-build-the-perfect-tariff/"
     },
     {
-      "source": "CBS News",
+      "source": "Biztoc.com",
       "time": "just now",
-      "headline": "60 Minutes Transcript: Lawmakers pressing Jensen Huang for answers",
-      "ticker": "INTC",
-      "keyword": "intel",
-      "url": "https://www.cbsnews.com/news/the-lawmakers-pressing-nvidias-jensen-huang-for-answers-60-minutes-transcript/"
+      "headline": "Former Hedge Fund Manager Shares 12 \u2018Bags of Crap\u2019 Investments Including Dogecoin, Trump Media Stock: \u2018Do Not\u2026",
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "url": "https://biztoc.com/x/ec0342f8b74e948a"
     }
   ],
   "tracked": [
@@ -24,98 +24,77 @@
       "ticker": "INTC",
       "keyword": "intel",
       "at": 58.51,
-      "now": 55.64,
+      "now": 55.35,
       "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 138.81,
-      "now": 130.87,
-      "days": 3
-    },
-    {
-      "ticker": "COIN",
-      "keyword": "coinbase",
-      "at": 91.32,
-      "now": 98.55,
+      "now": 129.86,
       "days": 3
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.94,
-      "now": 3.45,
+      "now": 3.34,
       "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 58.51,
-      "now": 55.64,
-      "days": 2
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 138.81,
-      "now": 130.87,
-      "days": 2
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.94,
-      "now": 3.45,
-      "days": 2
     },
     {
       "ticker": "MP",
       "keyword": "mp materials",
       "at": 39.66,
-      "now": 37.52,
-      "days": 2
+      "now": 36.45,
+      "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 138.81,
-      "now": 130.87,
-      "days": 1
+      "now": 129.86,
+      "days": 2
     },
     {
       "ticker": "PLTR",
       "keyword": "palantir",
       "at": 177.92,
-      "now": 177.56,
-      "days": 1
+      "now": 184.42,
+      "days": 2
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.94,
-      "now": 3.45,
-      "days": 1
+      "now": 3.34,
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 58.51,
-      "now": 55.64,
-      "days": 1
+      "now": 55.35,
+      "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 130.87,
-      "now": 130.87,
+      "now": 129.86,
       "days": 0
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 55.64,
-      "now": 55.64,
+      "now": 55.35,
+      "days": 0
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 3.34,
+      "now": 3.34,
       "days": 0
     }
   ]
