@@ -1,36 +1,6 @@
 {
   "mentions": [
     {
-      "keyword": "tariff",
-      "ticker": null,
-      "date_detected": "2026-12-03T15:46:45.994133",
-      "price_at_detection": null,
-      "headline": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories , Industrial Plants, and Businesses are opening up at record numbers and speed because these foreign companies and countries don\u2019t want to pay the Tariffs that I imposed on them. They are instead spending TRILLIONS OF DOLLARS in our Country in order to make their product here so that they don\u2019t have to pay Tariffs at the gate. Once their plant opens, THERE WILL BE NO TARIFF ON THEM. They won\u2019t be stealing our jobs and companies anymore, like has gone on for the past 40 years. Every country was ripping us off, and charging Tariffs at very high, even unsustainable, levels. For years the U.S.A. was said to be run by \u201cSTUPID\u201d people. The whole World was \u201ckilling\u201d us with Tariffs, and worse. There was a FLIGHT OF JOBS out of the U.SA. Entire industries were being depleted and destroyed - BUT NOT ANYMORE, the exact opposite is happening! Jobs and businesses are coming back, IN RECORD NUMBERS. OUR COUNTRIES FINANCIAL AND JOBS NUMBERS ARE THE BEST EVER, ALL BECAUSE OF TARIFFS, AND ME. Once these leaders\u2019 businesses open, immediately after the facilities are built, there will be no Tariffs on those products made in the U.S.A. They willcompletely disappear. Also, the mere threat of Tariffs are vital for negotiating with foreign countries on subjects unrelated to trade - LIKE WAR AND PEACE. I have settled 8 Wars, 5 of which were due to the mere mention of Tariffs. Don\u2019t let the dummies fool you with their ridiculous anti-Tariff talk. It\u2019s just the way it is and, OUR COUNTRY IS RESPECTED AGAIN, RESPECTED LIKE NEVER BEFORE!President DONALD J. TRUMP",
-      "url": "https://www.trumpstruth.org/statuses/43792",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
-      "date_detected": "2026-12-03T15:46:46.295995",
-      "price_at_detection": 62.22,
-      "headline": "Shannon Bream is having a show on what she calls Artificial Intelligence (AI) \u2014 She says, \u201cArtificial,\u201d over and over again. Can someone please explain to her that it\u2019s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "url": "https://www.trumpstruth.org/statuses/43771",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
-      "date_detected": "2026-12-03T15:46:46.408296",
-      "price_at_detection": 148.17,
-      "headline": "JD Vance\u2019s Role in the Nvidia Affair Revealed in Closed Door Testimony",
-      "url": "https://talkingpointsmemo.com/news/jd-vances-role-in-the-nvidia-affair-revealed-in-closed-door-testimony",
-      "source": "TPM",
-      "direct": false
-    },
-    {
       "keyword": "intel",
       "ticker": "INTC",
       "date_detected": "2026-12-04T21:26:37.007495",
@@ -198,6 +168,26 @@
       "headline": "Donald Trump Jr.-Linked Company Gets $35Million Government Payment After Missing Spending Target",
       "url": "https://radaronline.com/p/donald-trump-jr-linked-company-gets-35million-government-payment-after-missing-spending-target/",
       "source": "Radaronline.com",
+      "direct": false
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-08T02:53:45.151632",
+      "price_at_detection": 130.87,
+      "headline": "The cult of the tech founder",
+      "url": "https://www.bbc.co.uk/programmes/p0prkkf3",
+      "source": "BBC News",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-08T02:53:45.340581",
+      "price_at_detection": 55.64,
+      "headline": "60 Minutes Transcript: Lawmakers pressing Jensen Huang for answers",
+      "url": "https://www.cbsnews.com/news/the-lawmakers-pressing-nvidias-jensen-huang-for-answers-60-minutes-transcript/",
+      "source": "CBS News",
       "direct": false
     }
   ]

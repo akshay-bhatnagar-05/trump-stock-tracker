@@ -1,145 +1,121 @@
 {
-  "generatedAt": "2026-12-06T21:11:03.602876",
+  "generatedAt": "2026-12-08T02:53:46.277431",
   "directMentions": [],
   "indirectMentions": [
     {
-      "source": "Breitbart News",
+      "source": "BBC News",
       "time": "just now",
-      "headline": "Exclusive \u2014 Wynton Hall Warns Democrats Plan to Expand Nvidia Hearings to Advance Global AI Governance \u2018Power Grab\u2019",
+      "headline": "The cult of the tech founder",
       "ticker": "NVDA",
       "keyword": "nvidia",
-      "url": "https://www.breitbart.com/politics/2026/12/05/exclusive-wynton-hall-warns-democrats-plan-to-expand-nvidia-hearings-to-advance-global-ai-governance-power-grab/"
+      "url": "https://www.bbc.co.uk/programmes/p0prkkf3"
     },
     {
-      "source": "Business Insider",
+      "source": "CBS News",
       "time": "just now",
-      "headline": "A Brooklyn arts center apologizes for hosting Palantir\u2019s holiday bash: \u2018We got this wrong.\u2019",
-      "ticker": "PLTR",
-      "keyword": "palantir",
-      "url": "https://www.businessinsider.com/palantir-holiday-party-art-world-backlash-pioneer-works-2026-12"
-    },
-    {
-      "source": "Radaronline.com",
-      "time": "just now",
-      "headline": "Donald Trump's Truth Social Parent Company Reportedly Scrambles to Cover $25Million Crypto Margin Call Days After Taking Out $450Million Loan",
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "url": "https://radaronline.com/p/donald-trumps-truth-social-parent-company-reportedly-scrambles-to-cover-25million-crypto-margin-call-days-after-taking-out-450million-loan/"
-    },
-    {
-      "source": "The Times of India",
-      "time": "just now",
-      "headline": "DRI tracks truck carrying ganja from Odisha through Jharkhand, seizes 670kg worth Rs 3.35 crore after 24-hour surveillance in UP",
+      "headline": "60 Minutes Transcript: Lawmakers pressing Jensen Huang for answers",
       "ticker": "INTC",
       "keyword": "intel",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/dri-tracks-truck-carrying-ganja-from-odisha-through-jharkhand-seizes-670kg-worth-rs-3-35-crore-after-24-hour-surveillance-in-up/articleshow/136485133.cms"
-    },
-    {
-      "source": "Radaronline.com",
-      "time": "just now",
-      "headline": "Donald Trump Jr.-Linked Company Gets $35Million Government Payment After Missing Spending Target",
-      "ticker": null,
-      "keyword": "vulcan elements",
-      "url": "https://radaronline.com/p/donald-trump-jr-linked-company-gets-35million-government-payment-after-missing-spending-target/"
+      "url": "https://www.cbsnews.com/news/the-lawmakers-pressing-nvidias-jensen-huang-for-answers-60-minutes-transcript/"
     }
   ],
   "tracked": [
     {
       "ticker": "INTC",
       "keyword": "intel",
-      "at": 62.22,
-      "now": 58.51,
-      "days": 3
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 148.17,
-      "now": 138.81,
-      "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
       "at": 58.51,
-      "now": 58.51,
-      "days": 1
+      "now": 55.64,
+      "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 138.81,
-      "now": 138.81,
-      "days": 1
+      "now": 130.87,
+      "days": 3
     },
     {
       "ticker": "COIN",
       "keyword": "coinbase",
       "at": 91.32,
-      "now": 91.32,
-      "days": 1
+      "now": 98.55,
+      "days": 3
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.94,
-      "now": 3.94,
-      "days": 1
+      "now": 3.45,
+      "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 58.51,
-      "now": 58.51,
-      "days": 0
+      "now": 55.64,
+      "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 138.81,
-      "now": 138.81,
-      "days": 0
+      "now": 130.87,
+      "days": 2
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.94,
-      "now": 3.94,
-      "days": 0
+      "now": 3.45,
+      "days": 2
     },
     {
       "ticker": "MP",
       "keyword": "mp materials",
       "at": 39.66,
-      "now": 39.66,
-      "days": 0
+      "now": 37.52,
+      "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 138.81,
-      "now": 138.81,
-      "days": 0
+      "now": 130.87,
+      "days": 1
     },
     {
       "ticker": "PLTR",
       "keyword": "palantir",
       "at": 177.92,
-      "now": 177.92,
-      "days": 0
+      "now": 177.56,
+      "days": 1
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.94,
-      "now": 3.94,
-      "days": 0
+      "now": 3.45,
+      "days": 1
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 58.51,
-      "now": 58.51,
+      "now": 55.64,
+      "days": 1
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 130.87,
+      "now": 130.87,
+      "days": 0
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 55.64,
+      "now": 55.64,
       "days": 0
     }
   ]
