@@ -1,100 +1,117 @@
 {
-  "generatedAt": "2026-12-08T23:59:35.757980",
-  "directMentions": [],
-  "indirectMentions": [
+  "generatedAt": "2026-12-10T04:01:32.171223",
+  "directMentions": [
     {
-      "source": "Breitbart News",
+      "source": "truth_social",
       "time": "just now",
-      "headline": "Breitbart Business Digest: How to Build the Perfect Tariff",
-      "ticker": null,
-      "keyword": "tariff",
-      "url": "https://www.breitbart.com/economy/2026/12/07/breitbart-business-digest-how-to-build-the-perfect-tariff/"
+      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
+      "ticker": "INTC",
+      "keyword": "intel",
+      "url": "https://www.trumpstruth.org/statuses/43894"
     },
     {
-      "source": "Biztoc.com",
+      "source": "truth_social",
       "time": "just now",
-      "headline": "Former Hedge Fund Manager Shares 12 \u2018Bags of Crap\u2019 Investments Including Dogecoin, Trump Media Stock: \u2018Do Not\u2026",
+      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "url": "https://www.trumpstruth.org/statuses/43894"
+    }
+  ],
+  "indirectMentions": [
+    {
+      "source": "newsBTC",
+      "time": "just now",
+      "headline": "Trump\u2019s Crypto and Truth Social Bets Shed $3.3 Billion in 2026",
       "ticker": "DJT",
       "keyword": "trump media",
-      "url": "https://biztoc.com/x/ec0342f8b74e948a"
+      "url": "https://www.newsbtc.com/altcoin-news/trump-crypto-losses-truth-social/"
+    },
+    {
+      "source": "The Times of India",
+      "time": "just now",
+      "headline": "Michael Dell replies to Elon Musk\u2019s SpaceX shares donation announcement, explains why it is different from his $6.25 billion gift: \u2018In case you haven\u2019t been paying attention\u2026\u2019",
+      "ticker": "DELL",
+      "keyword": "dell",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-replies-to-elon-musks-spacex-shares-donation-announcement-explains-why-it-is-different-from-his-6-25-billion-gift-in-case-you-havent-been-paying-attention/articleshow/136578196.cms"
     }
   ],
   "tracked": [
     {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 58.51,
-      "now": 55.35,
-      "days": 3
-    },
-    {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 138.81,
-      "now": 129.86,
+      "now": 132.82,
       "days": 3
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.94,
-      "now": 3.34,
-      "days": 3
-    },
-    {
-      "ticker": "MP",
-      "keyword": "mp materials",
-      "at": 39.66,
-      "now": 36.45,
-      "days": 3
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 138.81,
-      "now": 129.86,
-      "days": 2
     },
     {
       "ticker": "PLTR",
       "keyword": "palantir",
       "at": 177.92,
-      "now": 184.42,
-      "days": 2
+      "now": 188.41,
+      "days": 3
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.94,
-      "now": 3.34,
-      "days": 2
+      "now": 3.27,
+      "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 58.51,
-      "now": 55.35,
-      "days": 2
+      "now": 57.55,
+      "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 130.87,
-      "now": 129.86,
-      "days": 0
+      "now": 132.82,
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 55.64,
-      "now": 55.35,
-      "days": 0
+      "now": 57.55,
+      "days": 2
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.34,
-      "now": 3.34,
+      "now": 3.27,
+      "days": 1
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 57.55,
+      "now": 57.55,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 132.82,
+      "now": 132.82,
+      "days": 0
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 3.27,
+      "now": 3.27,
+      "days": 0
+    },
+    {
+      "ticker": "DELL",
+      "keyword": "dell",
+      "at": 354.01,
+      "now": 354.01,
       "days": 0
     }
   ]
