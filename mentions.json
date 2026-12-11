@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:01:32.171223",
+  "generatedAt": "2026-12-11T06:30:30.780138",
   "directMentions": [
     {
       "source": "truth_social",
@@ -20,98 +20,76 @@
   ],
   "indirectMentions": [
     {
-      "source": "newsBTC",
+      "source": "Biztoc.com",
       "time": "just now",
-      "headline": "Trump\u2019s Crypto and Truth Social Bets Shed $3.3 Billion in 2026",
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "url": "https://www.newsbtc.com/altcoin-news/trump-crypto-losses-truth-social/"
-    },
-    {
-      "source": "The Times of India",
-      "time": "just now",
-      "headline": "Michael Dell replies to Elon Musk\u2019s SpaceX shares donation announcement, explains why it is different from his $6.25 billion gift: \u2018In case you haven\u2019t been paying attention\u2026\u2019",
-      "ticker": "DELL",
-      "keyword": "dell",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-replies-to-elon-musks-spacex-shares-donation-announcement-explains-why-it-is-different-from-his-6-25-billion-gift-in-case-you-havent-been-paying-attention/articleshow/136578196.cms"
+      "headline": "Kash Patel Bought Leveraged Chip Fund on the Day Trump Paused Tariffs",
+      "ticker": null,
+      "keyword": "tariff",
+      "url": "https://biztoc.com/x/dffddd048528e48e"
     }
   ],
   "tracked": [
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
-      "at": 138.81,
-      "now": 132.82,
-      "days": 3
-    },
-    {
-      "ticker": "PLTR",
-      "keyword": "palantir",
-      "at": 177.92,
-      "now": 188.41,
-      "days": 3
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.94,
-      "now": 3.27,
-      "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 58.51,
-      "now": 57.55,
-      "days": 3
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
       "at": 130.87,
-      "now": 132.82,
-      "days": 2
+      "now": 125.57,
+      "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 55.64,
-      "now": 57.55,
-      "days": 2
+      "now": 53.28,
+      "days": 3
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.34,
-      "now": 3.27,
-      "days": 1
+      "now": 3.17,
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.55,
-      "now": 57.55,
-      "days": 0
+      "now": 53.28,
+      "days": 1
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 132.82,
-      "now": 132.82,
-      "days": 0
+      "now": 125.57,
+      "days": 1
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.27,
-      "now": 3.27,
-      "days": 0
+      "now": 3.17,
+      "days": 1
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 354.01,
-      "now": 354.01,
+      "now": 329.99,
+      "days": 1
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 53.28,
+      "now": 53.28,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 125.57,
+      "now": 125.57,
       "days": 0
     }
   ]

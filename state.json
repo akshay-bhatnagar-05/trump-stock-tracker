@@ -3,56 +3,6 @@
     {
       "keyword": "nvidia",
       "ticker": "NVDA",
-      "date_detected": "2026-12-06T21:11:02.638625",
-      "price_at_detection": 138.81,
-      "headline": "Exclusive \u2014 Wynton Hall Warns Democrats Plan to Expand Nvidia Hearings to Advance Global AI Governance \u2018Power Grab\u2019",
-      "url": "https://www.breitbart.com/politics/2026/12/05/exclusive-wynton-hall-warns-democrats-plan-to-expand-nvidia-hearings-to-advance-global-ai-governance-power-grab/",
-      "source": "Breitbart News",
-      "direct": false
-    },
-    {
-      "keyword": "palantir",
-      "ticker": "PLTR",
-      "date_detected": "2026-12-06T21:11:02.896672",
-      "price_at_detection": 177.92,
-      "headline": "A Brooklyn arts center apologizes for hosting Palantir\u2019s holiday bash: \u2018We got this wrong.\u2019",
-      "url": "https://www.businessinsider.com/palantir-holiday-party-art-world-backlash-pioneer-works-2026-12",
-      "source": "Business Insider",
-      "direct": false
-    },
-    {
-      "keyword": "trump media",
-      "ticker": "DJT",
-      "date_detected": "2026-12-06T21:11:03.070037",
-      "price_at_detection": 3.94,
-      "headline": "Donald Trump's Truth Social Parent Company Reportedly Scrambles to Cover $25Million Crypto Margin Call Days After Taking Out $450Million Loan",
-      "url": "https://radaronline.com/p/donald-trumps-truth-social-parent-company-reportedly-scrambles-to-cover-25million-crypto-margin-call-days-after-taking-out-450million-loan/",
-      "source": "Radaronline.com",
-      "direct": false
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
-      "date_detected": "2026-12-06T21:11:03.225356",
-      "price_at_detection": 58.51,
-      "headline": "DRI tracks truck carrying ganja from Odisha through Jharkhand, seizes 670kg worth Rs 3.35 crore after 24-hour surveillance in UP",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/dri-tracks-truck-carrying-ganja-from-odisha-through-jharkhand-seizes-670kg-worth-rs-3-35-crore-after-24-hour-surveillance-in-up/articleshow/136485133.cms",
-      "source": "The Times of India",
-      "direct": false
-    },
-    {
-      "keyword": "vulcan elements",
-      "ticker": null,
-      "date_detected": "2026-12-06T21:11:03.225425",
-      "price_at_detection": null,
-      "headline": "Donald Trump Jr.-Linked Company Gets $35Million Government Payment After Missing Spending Target",
-      "url": "https://radaronline.com/p/donald-trump-jr-linked-company-gets-35million-government-payment-after-missing-spending-target/",
-      "source": "Radaronline.com",
-      "direct": false
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
       "date_detected": "2026-12-08T02:53:45.151632",
       "price_at_detection": 130.87,
       "headline": "The cult of the tech founder",
@@ -128,6 +78,36 @@
       "headline": "Michael Dell replies to Elon Musk\u2019s SpaceX shares donation announcement, explains why it is different from his $6.25 billion gift: \u2018In case you haven\u2019t been paying attention\u2026\u2019",
       "url": "https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-replies-to-elon-musks-spacex-shares-donation-announcement-explains-why-it-is-different-from-his-6-25-billion-gift-in-case-you-havent-been-paying-attention/articleshow/136578196.cms",
       "source": "The Times of India",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-11T06:30:30.329577",
+      "price_at_detection": 53.28,
+      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
+      "url": "https://www.trumpstruth.org/statuses/43894",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-11T06:30:30.464107",
+      "price_at_detection": 125.57,
+      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
+      "url": "https://www.trumpstruth.org/statuses/43894",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-11T06:30:30.464478",
+      "price_at_detection": null,
+      "headline": "Kash Patel Bought Leveraged Chip Fund on the Day Trump Paused Tariffs",
+      "url": "https://biztoc.com/x/dffddd048528e48e",
+      "source": "Biztoc.com",
       "direct": false
     }
   ]
