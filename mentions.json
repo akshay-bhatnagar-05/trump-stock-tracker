@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:30:30.780138",
+  "generatedAt": "2026-12-12T06:27:53.354121",
   "directMentions": [
     {
       "source": "truth_social",
@@ -20,76 +20,76 @@
   ],
   "indirectMentions": [
     {
-      "source": "Biztoc.com",
+      "source": "Fark.com",
       "time": "just now",
-      "headline": "Kash Patel Bought Leveraged Chip Fund on the Day Trump Paused Tariffs",
+      "headline": "Kash cashes in after grasping risky chip stock fund the day Trump crashed tariffs [Obvious]",
       "ticker": null,
       "keyword": "tariff",
-      "url": "https://biztoc.com/x/dffddd048528e48e"
+      "url": "https://www.fark.com/comments/14287822/Kash-cashes-in-after-grasping-risky-chip-stock-fund-day-Trump-crashed-tariffs"
     }
   ],
   "tracked": [
     {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 130.87,
-      "now": 125.57,
-      "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 55.64,
-      "now": 53.28,
-      "days": 3
-    },
-    {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.34,
-      "now": 3.17,
-      "days": 2
+      "now": 3.18,
+      "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.55,
-      "now": 53.28,
-      "days": 1
+      "now": 54.65,
+      "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 132.82,
-      "now": 125.57,
-      "days": 1
+      "now": 127.53,
+      "days": 2
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.27,
-      "now": 3.17,
-      "days": 1
+      "now": 3.18,
+      "days": 2
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 354.01,
-      "now": 329.99,
-      "days": 1
+      "now": 300.8,
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 53.28,
-      "now": 53.28,
+      "now": 54.65,
       "days": 0
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 125.57,
-      "now": 125.57,
+      "now": 127.53,
+      "days": 0
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 54.65,
+      "now": 54.65,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 127.53,
+      "now": 127.53,
       "days": 0
     }
   ]

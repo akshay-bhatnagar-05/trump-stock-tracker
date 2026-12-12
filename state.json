@@ -1,26 +1,6 @@
 {
   "mentions": [
     {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
-      "date_detected": "2026-12-08T02:53:45.151632",
-      "price_at_detection": 130.87,
-      "headline": "The cult of the tech founder",
-      "url": "https://www.bbc.co.uk/programmes/p0prkkf3",
-      "source": "BBC News",
-      "direct": false
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
-      "date_detected": "2026-12-08T02:53:45.340581",
-      "price_at_detection": 55.64,
-      "headline": "60 Minutes Transcript: Lawmakers pressing Jensen Huang for answers",
-      "url": "https://www.cbsnews.com/news/the-lawmakers-pressing-nvidias-jensen-huang-for-answers-60-minutes-transcript/",
-      "source": "CBS News",
-      "direct": false
-    },
-    {
       "keyword": "tariff",
       "ticker": null,
       "date_detected": "2026-12-08T23:59:34.715466",
@@ -108,6 +88,36 @@
       "headline": "Kash Patel Bought Leveraged Chip Fund on the Day Trump Paused Tariffs",
       "url": "https://biztoc.com/x/dffddd048528e48e",
       "source": "Biztoc.com",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-12T06:27:52.897781",
+      "price_at_detection": 54.65,
+      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
+      "url": "https://www.trumpstruth.org/statuses/43894",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-12T06:27:53.025873",
+      "price_at_detection": 127.53,
+      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
+      "url": "https://www.trumpstruth.org/statuses/43894",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-12T06:27:53.026087",
+      "price_at_detection": null,
+      "headline": "Kash cashes in after grasping risky chip stock fund the day Trump crashed tariffs [Obvious]",
+      "url": "https://www.fark.com/comments/14287822/Kash-cashes-in-after-grasping-risky-chip-stock-fund-day-Trump-crashed-tariffs",
+      "source": "Fark.com",
       "direct": false
     }
   ]
