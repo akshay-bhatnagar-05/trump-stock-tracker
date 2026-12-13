@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:27:53.354121",
+  "generatedAt": "2026-12-13T05:08:48.646677",
   "directMentions": [
     {
       "source": "truth_social",
@@ -20,61 +20,68 @@
   ],
   "indirectMentions": [
     {
-      "source": "Fark.com",
+      "source": "Biztoc.com",
       "time": "just now",
-      "headline": "Kash cashes in after grasping risky chip stock fund the day Trump crashed tariffs [Obvious]",
-      "ticker": null,
-      "keyword": "tariff",
-      "url": "https://www.fark.com/comments/14287822/Kash-cashes-in-after-grasping-risky-chip-stock-fund-day-Trump-crashed-tariffs"
+      "headline": "Trump Media\u2019s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins\u2019 Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "url": "https://biztoc.com/x/c817aea7650ff2e4"
     }
   ],
   "tracked": [
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.34,
-      "now": 3.18,
-      "days": 3
-    },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.55,
       "now": 54.65,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 132.82,
       "now": 127.53,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.27,
       "now": 3.18,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 354.01,
       "now": 300.8,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 53.28,
       "now": 54.65,
-      "days": 0
+      "days": 1
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 125.57,
+      "now": 127.53,
+      "days": 1
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 54.65,
+      "now": 54.65,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 127.53,
       "now": 127.53,
       "days": 0
     },
@@ -90,6 +97,13 @@
       "keyword": "nvidia",
       "at": 127.53,
       "now": 127.53,
+      "days": 0
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 3.18,
+      "now": 3.18,
       "days": 0
     }
   ]

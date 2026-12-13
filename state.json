@@ -1,26 +1,6 @@
 {
   "mentions": [
     {
-      "keyword": "tariff",
-      "ticker": null,
-      "date_detected": "2026-12-08T23:59:34.715466",
-      "price_at_detection": null,
-      "headline": "Breitbart Business Digest: How to Build the Perfect Tariff",
-      "url": "https://www.breitbart.com/economy/2026/12/07/breitbart-business-digest-how-to-build-the-perfect-tariff/",
-      "source": "Breitbart News",
-      "direct": false
-    },
-    {
-      "keyword": "trump media",
-      "ticker": "DJT",
-      "date_detected": "2026-12-08T23:59:35.058004",
-      "price_at_detection": 3.34,
-      "headline": "Former Hedge Fund Manager Shares 12 \u2018Bags of Crap\u2019 Investments Including Dogecoin, Trump Media Stock: \u2018Do Not\u2026",
-      "url": "https://biztoc.com/x/ec0342f8b74e948a",
-      "source": "Biztoc.com",
-      "direct": false
-    },
-    {
       "keyword": "intel",
       "ticker": "INTC",
       "date_detected": "2026-12-10T04:01:31.352620",
@@ -118,6 +98,36 @@
       "headline": "Kash cashes in after grasping risky chip stock fund the day Trump crashed tariffs [Obvious]",
       "url": "https://www.fark.com/comments/14287822/Kash-cashes-in-after-grasping-risky-chip-stock-fund-day-Trump-crashed-tariffs",
       "source": "Fark.com",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-13T05:08:48.154628",
+      "price_at_detection": 54.65,
+      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
+      "url": "https://www.trumpstruth.org/statuses/43894",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-13T05:08:48.288043",
+      "price_at_detection": 127.53,
+      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
+      "url": "https://www.trumpstruth.org/statuses/43894",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "trump media",
+      "ticker": "DJT",
+      "date_detected": "2026-12-13T05:08:48.399890",
+      "price_at_detection": 3.18,
+      "headline": "Trump Media\u2019s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins\u2019 Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
+      "url": "https://biztoc.com/x/c817aea7650ff2e4",
+      "source": "Biztoc.com",
       "direct": false
     }
   ]
