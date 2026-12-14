@@ -3,46 +3,6 @@
     {
       "keyword": "intel",
       "ticker": "INTC",
-      "date_detected": "2026-12-10T04:01:31.352620",
-      "price_at_detection": 57.55,
-      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
-      "url": "https://www.trumpstruth.org/statuses/43894",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
-      "date_detected": "2026-12-10T04:01:31.547038",
-      "price_at_detection": 132.82,
-      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
-      "url": "https://www.trumpstruth.org/statuses/43894",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "trump media",
-      "ticker": "DJT",
-      "date_detected": "2026-12-10T04:01:31.674190",
-      "price_at_detection": 3.27,
-      "headline": "Trump\u2019s Crypto and Truth Social Bets Shed $3.3 Billion in 2026",
-      "url": "https://www.newsbtc.com/altcoin-news/trump-crypto-losses-truth-social/",
-      "source": "newsBTC",
-      "direct": false
-    },
-    {
-      "keyword": "dell",
-      "ticker": "DELL",
-      "date_detected": "2026-12-10T04:01:31.807130",
-      "price_at_detection": 354.01,
-      "headline": "Michael Dell replies to Elon Musk\u2019s SpaceX shares donation announcement, explains why it is different from his $6.25 billion gift: \u2018In case you haven\u2019t been paying attention\u2026\u2019",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-replies-to-elon-musks-spacex-shares-donation-announcement-explains-why-it-is-different-from-his-6-25-billion-gift-in-case-you-havent-been-paying-attention/articleshow/136578196.cms",
-      "source": "The Times of India",
-      "direct": false
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
       "date_detected": "2026-12-11T06:30:30.329577",
       "price_at_detection": 53.28,
       "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
@@ -128,6 +88,46 @@
       "headline": "Trump Media\u2019s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins\u2019 Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
       "url": "https://biztoc.com/x/c817aea7650ff2e4",
       "source": "Biztoc.com",
+      "direct": false
+    },
+    {
+      "keyword": "trump media",
+      "ticker": "DJT",
+      "date_detected": "2026-12-14T04:18:54.939289",
+      "price_at_detection": 3.18,
+      "headline": "Trump Media Bitcoin Wallet Is 43% Lighter After a Third 150 BTC Binance Deposit",
+      "url": "https://www.dcforecasts.com/bitcoin-news/trump-media-bitcoin-third-150-btc-binance-deposit/",
+      "source": "Dcforecasts.com",
+      "direct": false
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-14T04:18:55.115736",
+      "price_at_detection": 127.53,
+      "headline": "Michael Goodwin: Trump admin infighting has hit a boiling point \u2014 thanks to Jensen Huang\u2019s Nvidia scandal",
+      "url": "https://nypost.com/2026/12/12/opinion/michael-goodwin-trump-admin-infighting-has-hit-a-boiling-point-thanks-to-jensen-huangs-nvidia-scandal/",
+      "source": "New York Post",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-14T04:18:55.323432",
+      "price_at_detection": 54.65,
+      "headline": "PM demands AI companies help solve hacking wave ahead of G20",
+      "url": "https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938",
+      "source": "ABC News (AU)",
+      "direct": false
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-14T04:18:55.323473",
+      "price_at_detection": null,
+      "headline": "Canada, India agree to slash or eliminate most tariffs",
+      "url": "https://www.rte.ie/news/world/2026/1213/1602729-canada-india-deal/",
+      "source": "RTE",
       "direct": false
     }
   ]
