@@ -1,109 +1,101 @@
 {
-  "generatedAt": "2026-12-14T04:18:55.589045",
+  "generatedAt": "2026-12-15T10:43:07.311451",
   "directMentions": [],
   "indirectMentions": [
     {
-      "source": "Dcforecasts.com",
+      "source": "Abcnews.com",
       "time": "just now",
-      "headline": "Trump Media Bitcoin Wallet Is 43% Lighter After a Third 150 BTC Binance Deposit",
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "url": "https://www.dcforecasts.com/bitcoin-news/trump-media-bitcoin-third-150-btc-binance-deposit/"
-    },
-    {
-      "source": "New York Post",
-      "time": "just now",
-      "headline": "Michael Goodwin: Trump admin infighting has hit a boiling point \u2014 thanks to Jensen Huang\u2019s Nvidia scandal",
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "url": "https://nypost.com/2026/12/12/opinion/michael-goodwin-trump-admin-infighting-has-hit-a-boiling-point-thanks-to-jensen-huangs-nvidia-scandal/"
-    },
-    {
-      "source": "ABC News (AU)",
-      "time": "just now",
-      "headline": "PM demands AI companies help solve hacking wave ahead of G20",
-      "ticker": "INTC",
-      "keyword": "intel",
-      "url": "https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938"
-    },
-    {
-      "source": "RTE",
-      "time": "just now",
-      "headline": "Canada, India agree to slash or eliminate most tariffs",
+      "headline": "Mexico and the US push for an interim trade deal ahead of the G20 summit",
       "ticker": null,
       "keyword": "tariff",
-      "url": "https://www.rte.ie/news/world/2026/1213/1602729-canada-india-deal/"
+      "url": "https://abcnews.com/International/wireStory/mexico-us-push-interim-trade-deal-ahead-g20-138899350"
+    },
+    {
+      "source": "Punjabkesari.com",
+      "time": "just now",
+      "headline": "PM Modi, Google CEO Pichai discuss AI investments in India (Ld) - english.punjabkesari.com",
+      "ticker": "INTC",
+      "keyword": "intel",
+      "url": "https://english.punjabkesari.com/business/pm-modi-pichai-discuss-ai-investments-in-india/"
+    },
+    {
+      "source": "CNBC",
+      "time": "just now",
+      "headline": "Nvidia should do the chip sector a favor and cut its guidance, Klay\u2019s Aadil Ebrahim says",
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
     }
   ],
   "tracked": [
     {
       "ticker": "INTC",
       "keyword": "intel",
-      "at": 53.28,
-      "now": 54.65,
-      "days": 2
+      "at": 54.65,
+      "now": 51.86,
+      "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
-      "at": 125.57,
-      "now": 127.53,
-      "days": 2
+      "at": 127.53,
+      "now": 123.62,
+      "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 54.65,
-      "now": 54.65,
+      "now": 51.86,
+      "days": 2
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 127.53,
+      "now": 123.62,
+      "days": 2
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 3.18,
+      "now": 3.05,
+      "days": 2
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 3.18,
+      "now": 3.05,
       "days": 1
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 127.53,
-      "now": 127.53,
+      "now": 123.62,
       "days": 1
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 54.65,
-      "now": 54.65,
-      "days": 0
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 127.53,
-      "now": 127.53,
-      "days": 0
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.18,
-      "now": 3.18,
-      "days": 0
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.18,
-      "now": 3.18,
-      "days": 0
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 127.53,
-      "now": 127.53,
-      "days": 0
+      "now": 51.86,
+      "days": 1
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
-      "at": 54.65,
-      "now": 54.65,
+      "at": 51.86,
+      "now": 51.86,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 123.62,
+      "now": 123.62,
       "days": 0
     }
   ]

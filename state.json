@@ -3,36 +3,6 @@
     {
       "keyword": "intel",
       "ticker": "INTC",
-      "date_detected": "2026-12-11T06:30:30.329577",
-      "price_at_detection": 53.28,
-      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
-      "url": "https://www.trumpstruth.org/statuses/43894",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
-      "date_detected": "2026-12-11T06:30:30.464107",
-      "price_at_detection": 125.57,
-      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
-      "url": "https://www.trumpstruth.org/statuses/43894",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "tariff",
-      "ticker": null,
-      "date_detected": "2026-12-11T06:30:30.464478",
-      "price_at_detection": null,
-      "headline": "Kash Patel Bought Leveraged Chip Fund on the Day Trump Paused Tariffs",
-      "url": "https://biztoc.com/x/dffddd048528e48e",
-      "source": "Biztoc.com",
-      "direct": false
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
       "date_detected": "2026-12-12T06:27:52.897781",
       "price_at_detection": 54.65,
       "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
@@ -128,6 +98,36 @@
       "headline": "Canada, India agree to slash or eliminate most tariffs",
       "url": "https://www.rte.ie/news/world/2026/1213/1602729-canada-india-deal/",
       "source": "RTE",
+      "direct": false
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-15T10:43:05.728476",
+      "price_at_detection": null,
+      "headline": "Mexico and the US push for an interim trade deal ahead of the G20 summit",
+      "url": "https://abcnews.com/International/wireStory/mexico-us-push-interim-trade-deal-ahead-g20-138899350",
+      "source": "Abcnews.com",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-15T10:43:06.498570",
+      "price_at_detection": 51.86,
+      "headline": "PM Modi, Google CEO Pichai discuss AI investments in India (Ld) - english.punjabkesari.com",
+      "url": "https://english.punjabkesari.com/business/pm-modi-pichai-discuss-ai-investments-in-india/",
+      "source": "Punjabkesari.com",
+      "direct": false
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-15T10:43:06.718509",
+      "price_at_detection": 123.62,
+      "headline": "Nvidia should do the chip sector a favor and cut its guidance, Klay\u2019s Aadil Ebrahim says",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "source": "CNBC",
       "direct": false
     }
   ]
