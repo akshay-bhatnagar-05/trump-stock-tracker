@@ -1,38 +1,14 @@
 {
-  "generatedAt": "2026-12-16T06:26:02.013218",
+  "generatedAt": "2026-12-16T21:38:21.285414",
   "directMentions": [],
   "indirectMentions": [
     {
-      "source": "Business Standard",
-      "time": "just now",
-      "headline": "India-US interim trade deal: What happens to the two Section 301 probes?",
-      "ticker": null,
-      "keyword": "tariff",
-      "url": "https://www.business-standard.com/economy/news/india-us-interim-trade-deal-what-happens-to-the-two-section-301-probes-126121500359_1.html"
-    },
-    {
-      "source": "Naturalnews.com",
-      "time": "just now",
-      "headline": "GOP Senator Introduces Bill to Ban AI Chip Exports and Investments in China",
-      "ticker": "INTC",
-      "keyword": "intel",
-      "url": "https://www.naturalnews.com/2026-12-15-hawley-introduces-ban-ai-chip-exports-china.html"
-    },
-    {
       "source": "CNBC",
       "time": "just now",
-      "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
-    },
-    {
-      "source": "Slashdot.org",
-      "time": "just now",
-      "headline": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company - CNBC",
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=187070264"
+      "headline": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+      "ticker": "COIN",
+      "keyword": "coinbase",
+      "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html"
     }
   ],
   "tracked": [
@@ -40,91 +16,84 @@
       "ticker": "INTC",
       "keyword": "intel",
       "at": 54.65,
-      "now": 51.32,
+      "now": 53.65,
       "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 127.53,
-      "now": 119.22,
-      "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 54.65,
-      "now": 51.32,
-      "days": 3
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 127.53,
-      "now": 119.22,
+      "now": 123.28,
       "days": 3
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.18,
-      "now": 2.93,
+      "now": 3.04,
       "days": 3
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 3.18,
-      "now": 2.93,
+      "now": 3.04,
       "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 127.53,
-      "now": 119.22,
+      "now": 123.28,
       "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 54.65,
-      "now": 51.32,
+      "now": 53.65,
       "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 51.86,
-      "now": 51.32,
-      "days": 0
+      "now": 53.65,
+      "days": 1
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 123.62,
-      "now": 119.22,
-      "days": 0
+      "now": 123.28,
+      "days": 1
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 51.32,
-      "now": 51.32,
+      "now": 53.65,
       "days": 0
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 119.22,
-      "now": 119.22,
+      "now": 123.28,
       "days": 0
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 2.93,
-      "now": 2.93,
+      "now": 3.04,
+      "days": 0
+    },
+    {
+      "ticker": "COIN",
+      "keyword": "coinbase",
+      "at": 86.57,
+      "now": 86.57,
       "days": 0
     }
   ]
