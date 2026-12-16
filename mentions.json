@@ -1,30 +1,38 @@
 {
-  "generatedAt": "2026-12-15T10:43:07.311451",
+  "generatedAt": "2026-12-16T06:26:02.013218",
   "directMentions": [],
   "indirectMentions": [
     {
-      "source": "Abcnews.com",
+      "source": "Business Standard",
       "time": "just now",
-      "headline": "Mexico and the US push for an interim trade deal ahead of the G20 summit",
+      "headline": "India-US interim trade deal: What happens to the two Section 301 probes?",
       "ticker": null,
       "keyword": "tariff",
-      "url": "https://abcnews.com/International/wireStory/mexico-us-push-interim-trade-deal-ahead-g20-138899350"
+      "url": "https://www.business-standard.com/economy/news/india-us-interim-trade-deal-what-happens-to-the-two-section-301-probes-126121500359_1.html"
     },
     {
-      "source": "Punjabkesari.com",
+      "source": "Naturalnews.com",
       "time": "just now",
-      "headline": "PM Modi, Google CEO Pichai discuss AI investments in India (Ld) - english.punjabkesari.com",
+      "headline": "GOP Senator Introduces Bill to Ban AI Chip Exports and Investments in China",
       "ticker": "INTC",
       "keyword": "intel",
-      "url": "https://english.punjabkesari.com/business/pm-modi-pichai-discuss-ai-investments-in-india/"
+      "url": "https://www.naturalnews.com/2026-12-15-hawley-introduces-ban-ai-chip-exports-china.html"
     },
     {
       "source": "CNBC",
       "time": "just now",
-      "headline": "Nvidia should do the chip sector a favor and cut its guidance, Klay\u2019s Aadil Ebrahim says",
+      "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
       "ticker": "NVDA",
       "keyword": "nvidia",
-      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+    },
+    {
+      "source": "Slashdot.org",
+      "time": "just now",
+      "headline": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company - CNBC",
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187070264"
     }
   ],
   "tracked": [
@@ -32,70 +40,91 @@
       "ticker": "INTC",
       "keyword": "intel",
       "at": 54.65,
-      "now": 51.86,
+      "now": 51.32,
       "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 127.53,
-      "now": 123.62,
+      "now": 119.22,
       "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 54.65,
-      "now": 51.86,
+      "now": 51.32,
+      "days": 3
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 127.53,
+      "now": 119.22,
+      "days": 3
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 3.18,
+      "now": 2.93,
+      "days": 3
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 3.18,
+      "now": 2.93,
       "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 127.53,
-      "now": 123.62,
+      "now": 119.22,
       "days": 2
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.18,
-      "now": 3.05,
-      "days": 2
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.18,
-      "now": 3.05,
-      "days": 1
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 127.53,
-      "now": 123.62,
-      "days": 1
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 54.65,
-      "now": 51.86,
-      "days": 1
+      "now": 51.32,
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 51.86,
-      "now": 51.86,
+      "now": 51.32,
       "days": 0
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 123.62,
-      "now": 123.62,
+      "now": 119.22,
+      "days": 0
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 51.32,
+      "now": 51.32,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 119.22,
+      "now": 119.22,
+      "days": 0
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 2.93,
+      "now": 2.93,
       "days": 0
     }
   ]

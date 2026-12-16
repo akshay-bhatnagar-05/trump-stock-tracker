@@ -129,6 +129,46 @@
       "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
       "source": "CNBC",
       "direct": false
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-16T06:26:00.208147",
+      "price_at_detection": null,
+      "headline": "India-US interim trade deal: What happens to the two Section 301 probes?",
+      "url": "https://www.business-standard.com/economy/news/india-us-interim-trade-deal-what-happens-to-the-two-section-301-probes-126121500359_1.html",
+      "source": "Business Standard",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-16T06:26:01.008643",
+      "price_at_detection": 51.32,
+      "headline": "GOP Senator Introduces Bill to Ban AI Chip Exports and Investments in China",
+      "url": "https://www.naturalnews.com/2026-12-15-hawley-introduces-ban-ai-chip-exports-china.html",
+      "source": "Naturalnews.com",
+      "direct": false
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-16T06:26:01.238108",
+      "price_at_detection": 119.22,
+      "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "source": "CNBC",
+      "direct": false
+    },
+    {
+      "keyword": "trump media",
+      "ticker": "DJT",
+      "date_detected": "2026-12-16T06:26:01.446007",
+      "price_at_detection": 2.93,
+      "headline": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company - CNBC",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187070264",
+      "source": "Slashdot.org",
+      "direct": false
     }
   ]
 }
