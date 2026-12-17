@@ -1,36 +1,6 @@
 {
   "mentions": [
     {
-      "keyword": "intel",
-      "ticker": "INTC",
-      "date_detected": "2026-12-13T05:08:48.154628",
-      "price_at_detection": 54.65,
-      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
-      "url": "https://www.trumpstruth.org/statuses/43894",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
-      "date_detected": "2026-12-13T05:08:48.288043",
-      "price_at_detection": 127.53,
-      "headline": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to \u201ca Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.\u201d A very sad story!",
-      "url": "https://www.trumpstruth.org/statuses/43894",
-      "source": "truth_social",
-      "direct": true
-    },
-    {
-      "keyword": "trump media",
-      "ticker": "DJT",
-      "date_detected": "2026-12-13T05:08:48.399890",
-      "price_at_detection": 3.18,
-      "headline": "Trump Media\u2019s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins\u2019 Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
-      "url": "https://biztoc.com/x/c817aea7650ff2e4",
-      "source": "Biztoc.com",
-      "direct": false
-    },
-    {
       "keyword": "trump media",
       "ticker": "DJT",
       "date_detected": "2026-12-14T04:18:54.939289",
@@ -148,6 +118,46 @@
       "headline": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
       "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
       "source": "CNBC",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-17T18:18:09.480431",
+      "price_at_detection": 57.795,
+      "headline": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World\u2019s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently delivering on their Commitments to protect the interests, and improve the lives, of all Americans. This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence, which many say is bigger than the Industrial Revolution, and the Internet, while also ensuring that we are keeping the American People SAFE. Many others, including Great Companies and powerful Countries, have expressed a strong interest in also signing the Historic White House Accord and being a part of my Administration\u2019s, and our Country\u2019s, leadership in SI. After careful consideration, I am proud to announce that I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House. Together, we will take our Country to new highs. Thank you for your attention to this matter! President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43965",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-17T18:18:09.726122",
+      "price_at_detection": 137.335,
+      "headline": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World\u2019s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently delivering on their Commitments to protect the interests, and improve the lives, of all Americans. This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence, which many say is bigger than the Industrial Revolution, and the Internet, while also ensuring that we are keeping the American People SAFE. Many others, including Great Companies and powerful Countries, have expressed a strong interest in also signing the Historic White House Accord and being a part of my Administration\u2019s, and our Country\u2019s, leadership in SI. After careful consideration, I am proud to announce that I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House. Together, we will take our Country to new highs. Thank you for your attention to this matter! President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43965",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-17T18:18:09.726854",
+      "price_at_detection": null,
+      "headline": "India-EU FTA: How \u2018mother of all trade deals\u2019 benefits India, what gets cheaper for you & sector-wise impact - top 10 points",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-how-mother-of-all-trade-deals-benefits-india-what-gets-cheaper-for-you-sector-wise-impact-top-10-points/articleshow/136793991.cms",
+      "source": "The Times of India",
+      "direct": false
+    },
+    {
+      "keyword": "trump media",
+      "ticker": "DJT",
+      "date_detected": "2026-12-17T18:18:09.967268",
+      "price_at_detection": 2.95,
+      "headline": "Binance Says 900 BTC From Trump Media-Linked Wallet Went to OTC Broker",
+      "url": "https://bitcoinfoundation.org/news/bitcoin/binance-says-900-btc-from-trump-media-linked-wallet-went-to-otc-broker/",
+      "source": "Bitcoinfoundation.org",
       "direct": false
     }
   ]
