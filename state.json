@@ -1,46 +1,6 @@
 {
   "mentions": [
     {
-      "keyword": "trump media",
-      "ticker": "DJT",
-      "date_detected": "2026-12-14T04:18:54.939289",
-      "price_at_detection": 3.18,
-      "headline": "Trump Media Bitcoin Wallet Is 43% Lighter After a Third 150 BTC Binance Deposit",
-      "url": "https://www.dcforecasts.com/bitcoin-news/trump-media-bitcoin-third-150-btc-binance-deposit/",
-      "source": "Dcforecasts.com",
-      "direct": false
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
-      "date_detected": "2026-12-14T04:18:55.115736",
-      "price_at_detection": 127.53,
-      "headline": "Michael Goodwin: Trump admin infighting has hit a boiling point \u2014 thanks to Jensen Huang\u2019s Nvidia scandal",
-      "url": "https://nypost.com/2026/12/12/opinion/michael-goodwin-trump-admin-infighting-has-hit-a-boiling-point-thanks-to-jensen-huangs-nvidia-scandal/",
-      "source": "New York Post",
-      "direct": false
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
-      "date_detected": "2026-12-14T04:18:55.323432",
-      "price_at_detection": 54.65,
-      "headline": "PM demands AI companies help solve hacking wave ahead of G20",
-      "url": "https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938",
-      "source": "ABC News (AU)",
-      "direct": false
-    },
-    {
-      "keyword": "tariff",
-      "ticker": null,
-      "date_detected": "2026-12-14T04:18:55.323473",
-      "price_at_detection": null,
-      "headline": "Canada, India agree to slash or eliminate most tariffs",
-      "url": "https://www.rte.ie/news/world/2026/1213/1602729-canada-india-deal/",
-      "source": "RTE",
-      "direct": false
-    },
-    {
       "keyword": "tariff",
       "ticker": null,
       "date_detected": "2026-12-15T10:43:05.728476",
@@ -158,6 +118,46 @@
       "headline": "Binance Says 900 BTC From Trump Media-Linked Wallet Went to OTC Broker",
       "url": "https://bitcoinfoundation.org/news/bitcoin/binance-says-900-btc-from-trump-media-linked-wallet-went-to-otc-broker/",
       "source": "Bitcoinfoundation.org",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-18T18:01:56.674136",
+      "price_at_detection": 57.99,
+      "headline": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World\u2019s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently delivering on their Commitments to protect the interests, and improve the lives, of all Americans. This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence, which many say is bigger than the Industrial Revolution, and the Internet, while also ensuring that we are keeping the American People SAFE. Many others, including Great Companies and powerful Countries, have expressed a strong interest in also signing the Historic White House Accord and being a part of my Administration\u2019s, and our Country\u2019s, leadership in SI. After careful consideration, I am proud to announce that I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House. Together, we will take our Country to new highs. Thank you for your attention to this matter! President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43965",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-18T18:01:56.782806",
+      "price_at_detection": 138.99,
+      "headline": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World\u2019s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently delivering on their Commitments to protect the interests, and improve the lives, of all Americans. This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence, which many say is bigger than the Industrial Revolution, and the Internet, while also ensuring that we are keeping the American People SAFE. Many others, including Great Companies and powerful Countries, have expressed a strong interest in also signing the Historic White House Accord and being a part of my Administration\u2019s, and our Country\u2019s, leadership in SI. After careful consideration, I am proud to announce that I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House. Together, we will take our Country to new highs. Thank you for your attention to this matter! President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43965",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-18T18:01:56.783230",
+      "price_at_detection": null,
+      "headline": "US lawmakers vote to ban Chinese EV sales until 2042",
+      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
+      "source": "BBC News",
+      "direct": false
+    },
+    {
+      "keyword": "critical minerals",
+      "ticker": null,
+      "date_detected": "2026-12-18T18:01:56.783508",
+      "price_at_detection": null,
+      "headline": "Tech and data centers\u2019 insatiable need for critical minerals mining is fueling river pollution around the world",
+      "url": "https://theconversation.com/tech-and-data-centers-insatiable-need-for-critical-minerals-mining-is-fueling-river-pollution-around-the-world-299173",
+      "source": "The Conversation Africa",
       "direct": false
     }
   ]

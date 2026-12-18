@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:18:10.636400",
+  "generatedAt": "2026-12-18T18:01:57.100595",
   "directMentions": [
     {
       "source": "truth_social",
@@ -20,105 +20,98 @@
   ],
   "indirectMentions": [
     {
-      "source": "The Times of India",
+      "source": "BBC News",
       "time": "just now",
-      "headline": "India-EU FTA: How \u2018mother of all trade deals\u2019 benefits India, what gets cheaper for you & sector-wise impact - top 10 points",
+      "headline": "US lawmakers vote to ban Chinese EV sales until 2042",
       "ticker": null,
       "keyword": "tariff",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-how-mother-of-all-trade-deals-benefits-india-what-gets-cheaper-for-you-sector-wise-impact-top-10-points/articleshow/136793991.cms"
+      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko"
     },
     {
-      "source": "Bitcoinfoundation.org",
+      "source": "The Conversation Africa",
       "time": "just now",
-      "headline": "Binance Says 900 BTC From Trump Media-Linked Wallet Went to OTC Broker",
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "url": "https://bitcoinfoundation.org/news/bitcoin/binance-says-900-btc-from-trump-media-linked-wallet-went-to-otc-broker/"
+      "headline": "Tech and data centers\u2019 insatiable need for critical minerals mining is fueling river pollution around the world",
+      "ticker": null,
+      "keyword": "critical minerals",
+      "url": "https://theconversation.com/tech-and-data-centers-insatiable-need-for-critical-minerals-mining-is-fueling-river-pollution-around-the-world-299173"
     }
   ],
   "tracked": [
     {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 3.18,
-      "now": 2.95,
-      "days": 3
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 127.53,
-      "now": 137.335,
-      "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 54.65,
-      "now": 57.795,
-      "days": 3
-    },
-    {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 51.86,
-      "now": 57.795,
-      "days": 2
+      "now": 57.99,
+      "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 123.62,
-      "now": 137.335,
-      "days": 2
+      "now": 138.99,
+      "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 51.32,
-      "now": 57.795,
-      "days": 1
+      "now": 57.99,
+      "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 119.22,
-      "now": 137.335,
-      "days": 1
+      "now": 138.99,
+      "days": 2
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 2.93,
-      "now": 2.95,
-      "days": 1
+      "now": 2.915,
+      "days": 2
     },
     {
       "ticker": "COIN",
       "keyword": "coinbase",
       "at": 86.57,
-      "now": 92.45,
-      "days": 0
+      "now": 92.775,
+      "days": 1
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.795,
-      "now": 57.795,
+      "now": 57.99,
       "days": 0
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 137.335,
-      "now": 137.335,
+      "now": 138.99,
       "days": 0
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 2.95,
-      "now": 2.95,
+      "now": 2.915,
+      "days": 0
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 57.99,
+      "now": 57.99,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 138.99,
+      "now": 138.99,
       "days": 0
     }
   ]
