@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:01:57.100595",
+  "generatedAt": "2026-12-19T17:30:50.790987",
   "directMentions": [
     {
       "source": "truth_social",
@@ -20,98 +20,105 @@
   ],
   "indirectMentions": [
     {
-      "source": "BBC News",
+      "source": "Raw Story",
       "time": "just now",
-      "headline": "US lawmakers vote to ban Chinese EV sales until 2042",
-      "ticker": null,
-      "keyword": "tariff",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko"
+      "headline": "Trump's new venture so 'utterly bizarre' it belongs in a 'Bond movie': analysis",
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "url": "https://www.rawstory.com/trump-merger-new-report-bond/"
     },
     {
-      "source": "The Conversation Africa",
+      "source": "Fortune",
       "time": "just now",
-      "headline": "Tech and data centers\u2019 insatiable need for critical minerals mining is fueling river pollution around the world",
+      "headline": "China confirms it\u2019s working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline",
       "ticker": null,
-      "keyword": "critical minerals",
-      "url": "https://theconversation.com/tech-and-data-centers-insatiable-need-for-critical-minerals-mining-is-fueling-river-pollution-around-the-world-299173"
+      "keyword": "tariff",
+      "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"
     }
   ],
   "tracked": [
     {
       "ticker": "INTC",
       "keyword": "intel",
-      "at": 51.86,
-      "now": 57.99,
-      "days": 3
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 123.62,
-      "now": 138.99,
-      "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
       "at": 51.32,
-      "now": 57.99,
-      "days": 2
+      "now": 58.8,
+      "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 119.22,
-      "now": 138.99,
-      "days": 2
+      "now": 141.22,
+      "days": 3
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 2.93,
-      "now": 2.915,
-      "days": 2
+      "now": 2.99,
+      "days": 3
     },
     {
       "ticker": "COIN",
       "keyword": "coinbase",
       "at": 86.57,
-      "now": 92.775,
-      "days": 1
+      "now": 93.67,
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.795,
-      "now": 57.99,
-      "days": 0
+      "now": 58.8,
+      "days": 1
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 137.335,
-      "now": 138.99,
-      "days": 0
+      "now": 141.22,
+      "days": 1
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 2.95,
-      "now": 2.915,
-      "days": 0
+      "now": 2.99,
+      "days": 1
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.99,
-      "now": 57.99,
+      "now": 58.8,
       "days": 0
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 138.99,
-      "now": 138.99,
+      "now": 141.22,
+      "days": 0
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 58.8,
+      "now": 58.8,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 141.22,
+      "now": 141.22,
+      "days": 0
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 2.99,
+      "now": 2.99,
       "days": 0
     }
   ]

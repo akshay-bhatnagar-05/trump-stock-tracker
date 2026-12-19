@@ -3,36 +3,6 @@
     {
       "keyword": "tariff",
       "ticker": null,
-      "date_detected": "2026-12-15T10:43:05.728476",
-      "price_at_detection": null,
-      "headline": "Mexico and the US push for an interim trade deal ahead of the G20 summit",
-      "url": "https://abcnews.com/International/wireStory/mexico-us-push-interim-trade-deal-ahead-g20-138899350",
-      "source": "Abcnews.com",
-      "direct": false
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
-      "date_detected": "2026-12-15T10:43:06.498570",
-      "price_at_detection": 51.86,
-      "headline": "PM Modi, Google CEO Pichai discuss AI investments in India (Ld) - english.punjabkesari.com",
-      "url": "https://english.punjabkesari.com/business/pm-modi-pichai-discuss-ai-investments-in-india/",
-      "source": "Punjabkesari.com",
-      "direct": false
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
-      "date_detected": "2026-12-15T10:43:06.718509",
-      "price_at_detection": 123.62,
-      "headline": "Nvidia should do the chip sector a favor and cut its guidance, Klay\u2019s Aadil Ebrahim says",
-      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-      "source": "CNBC",
-      "direct": false
-    },
-    {
-      "keyword": "tariff",
-      "ticker": null,
       "date_detected": "2026-12-16T06:26:00.208147",
       "price_at_detection": null,
       "headline": "India-US interim trade deal: What happens to the two Section 301 probes?",
@@ -158,6 +128,46 @@
       "headline": "Tech and data centers\u2019 insatiable need for critical minerals mining is fueling river pollution around the world",
       "url": "https://theconversation.com/tech-and-data-centers-insatiable-need-for-critical-minerals-mining-is-fueling-river-pollution-around-the-world-299173",
       "source": "The Conversation Africa",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-19T17:30:50.032399",
+      "price_at_detection": 58.8,
+      "headline": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World\u2019s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently delivering on their Commitments to protect the interests, and improve the lives, of all Americans. This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence, which many say is bigger than the Industrial Revolution, and the Internet, while also ensuring that we are keeping the American People SAFE. Many others, including Great Companies and powerful Countries, have expressed a strong interest in also signing the Historic White House Accord and being a part of my Administration\u2019s, and our Country\u2019s, leadership in SI. After careful consideration, I am proud to announce that I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House. Together, we will take our Country to new highs. Thank you for your attention to this matter! President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43965",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-19T17:30:50.169414",
+      "price_at_detection": 141.22,
+      "headline": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World\u2019s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently delivering on their Commitments to protect the interests, and improve the lives, of all Americans. This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence, which many say is bigger than the Industrial Revolution, and the Internet, while also ensuring that we are keeping the American People SAFE. Many others, including Great Companies and powerful Countries, have expressed a strong interest in also signing the Historic White House Accord and being a part of my Administration\u2019s, and our Country\u2019s, leadership in SI. After careful consideration, I am proud to announce that I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House. Together, we will take our Country to new highs. Thank you for your attention to this matter! President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43965",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "trump media",
+      "ticker": "DJT",
+      "date_detected": "2026-12-19T17:30:50.294540",
+      "price_at_detection": 2.99,
+      "headline": "Trump's new venture so 'utterly bizarre' it belongs in a 'Bond movie': analysis",
+      "url": "https://www.rawstory.com/trump-merger-new-report-bond/",
+      "source": "Raw Story",
+      "direct": false
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-19T17:30:50.294608",
+      "price_at_detection": null,
+      "headline": "China confirms it\u2019s working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline",
+      "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
+      "source": "Fortune",
       "direct": false
     }
   ]
