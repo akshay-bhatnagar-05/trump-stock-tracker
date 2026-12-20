@@ -1,46 +1,6 @@
 {
   "mentions": [
     {
-      "keyword": "tariff",
-      "ticker": null,
-      "date_detected": "2026-12-16T06:26:00.208147",
-      "price_at_detection": null,
-      "headline": "India-US interim trade deal: What happens to the two Section 301 probes?",
-      "url": "https://www.business-standard.com/economy/news/india-us-interim-trade-deal-what-happens-to-the-two-section-301-probes-126121500359_1.html",
-      "source": "Business Standard",
-      "direct": false
-    },
-    {
-      "keyword": "intel",
-      "ticker": "INTC",
-      "date_detected": "2026-12-16T06:26:01.008643",
-      "price_at_detection": 51.32,
-      "headline": "GOP Senator Introduces Bill to Ban AI Chip Exports and Investments in China",
-      "url": "https://www.naturalnews.com/2026-12-15-hawley-introduces-ban-ai-chip-exports-china.html",
-      "source": "Naturalnews.com",
-      "direct": false
-    },
-    {
-      "keyword": "nvidia",
-      "ticker": "NVDA",
-      "date_detected": "2026-12-16T06:26:01.238108",
-      "price_at_detection": 119.22,
-      "headline": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-      "source": "CNBC",
-      "direct": false
-    },
-    {
-      "keyword": "trump media",
-      "ticker": "DJT",
-      "date_detected": "2026-12-16T06:26:01.446007",
-      "price_at_detection": 2.93,
-      "headline": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company - CNBC",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=187070264",
-      "source": "Slashdot.org",
-      "direct": false
-    },
-    {
       "keyword": "coinbase",
       "ticker": "COIN",
       "date_detected": "2026-12-16T21:38:20.716220",
@@ -168,6 +128,36 @@
       "headline": "China confirms it\u2019s working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline",
       "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
       "source": "Fortune",
+      "direct": false
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-20T17:40:17.549951",
+      "price_at_detection": 58.8,
+      "headline": "We have submitted a Report on Election Fraud and Foreign Election Interference in a timely manner. It is both comprehensive and highly accurate and, it is also, at this moment, temporarily classified, but will be declassified at the appropriate time. Thank you to Jay Clayton, the Director of National Intelligence, and all who worked on this important Report. Thank you also to the White House Government Transparency Task Force, whose time has been extended because their findings are extensive. Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/44004",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-20T17:40:17.653484",
+      "price_at_detection": 141.22,
+      "headline": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World\u2019s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently delivering on their Commitments to protect the interests, and improve the lives, of all Americans. This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence, which many say is bigger than the Industrial Revolution, and the Internet, while also ensuring that we are keeping the American People SAFE. Many others, including Great Companies and powerful Countries, have expressed a strong interest in also signing the Historic White House Accord and being a part of my Administration\u2019s, and our Country\u2019s, leadership in SI. After careful consideration, I am proud to announce that I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House. Together, we will take our Country to new highs. Thank you for your attention to this matter! President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/43965",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-20T17:40:17.653694",
+      "price_at_detection": null,
+      "headline": "Q&A: Two Alberta MPs talk trade, tariffs and how to build Canada",
+      "url": "https://www.cbc.ca/news/canada/edmonton/west-of-centre-podcast-majumdar-hogan-9.7464650",
+      "source": "CBC News",
       "direct": false
     }
   ]

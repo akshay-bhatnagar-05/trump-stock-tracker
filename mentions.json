@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T17:30:50.790987",
+  "generatedAt": "2026-12-20T17:40:17.931680",
   "directMentions": [
     {
       "source": "truth_social",
       "time": "just now",
-      "headline": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World\u2019s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently delivering on their Commitments to protect the interests, and improve the lives, of all Americans. This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence, which many say is bigger than the Industrial Revolution, and the Internet, while also ensuring that we are keeping the American People SAFE. Many others, including Great Companies and powerful Countries, have expressed a strong interest in also signing the Historic White House Accord and being a part of my Administration\u2019s, and our Country\u2019s, leadership in SI. After careful consideration, I am proud to announce that I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House. Together, we will take our Country to new highs. Thank you for your attention to this matter! President DONALD J. TRUMP",
+      "headline": "We have submitted a Report on Election Fraud and Foreign Election Interference in a timely manner. It is both comprehensive and highly accurate and, it is also, at this moment, temporarily classified, but will be declassified at the appropriate time. Thank you to Jay Clayton, the Director of National Intelligence, and all who worked on this important Report. Thank you also to the White House Government Transparency Task Force, whose time has been extended because their findings are extensive. Thank you for your attention to this matter. President DONALD J. TRUMP",
       "ticker": "INTC",
       "keyword": "intel",
-      "url": "https://www.trumpstruth.org/statuses/43965"
+      "url": "https://www.trumpstruth.org/statuses/44004"
     },
     {
       "source": "truth_social",
@@ -20,85 +20,77 @@
   ],
   "indirectMentions": [
     {
-      "source": "Raw Story",
+      "source": "CBC News",
       "time": "just now",
-      "headline": "Trump's new venture so 'utterly bizarre' it belongs in a 'Bond movie': analysis",
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "url": "https://www.rawstory.com/trump-merger-new-report-bond/"
-    },
-    {
-      "source": "Fortune",
-      "time": "just now",
-      "headline": "China confirms it\u2019s working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline",
+      "headline": "Q&A: Two Alberta MPs talk trade, tariffs and how to build Canada",
       "ticker": null,
       "keyword": "tariff",
-      "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"
+      "url": "https://www.cbc.ca/news/canada/edmonton/west-of-centre-podcast-majumdar-hogan-9.7464650"
     }
   ],
   "tracked": [
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 51.32,
-      "now": 58.8,
-      "days": 3
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 119.22,
-      "now": 141.22,
-      "days": 3
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 2.93,
-      "now": 2.99,
-      "days": 3
-    },
     {
       "ticker": "COIN",
       "keyword": "coinbase",
       "at": 86.57,
       "now": 93.67,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.795,
       "now": 58.8,
-      "days": 1
+      "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 137.335,
       "now": 141.22,
-      "days": 1
+      "days": 2
     },
     {
       "ticker": "DJT",
       "keyword": "trump media",
       "at": 2.95,
       "now": 2.99,
-      "days": 1
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.99,
       "now": 58.8,
-      "days": 0
+      "days": 1
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 138.99,
       "now": 141.22,
-      "days": 0
+      "days": 1
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 58.8,
+      "now": 58.8,
+      "days": 1
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 141.22,
+      "now": 141.22,
+      "days": 1
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 2.99,
+      "now": 2.99,
+      "days": 1
     },
     {
       "ticker": "INTC",
@@ -112,13 +104,6 @@
       "keyword": "nvidia",
       "at": 141.22,
       "now": 141.22,
-      "days": 0
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 2.99,
-      "now": 2.99,
       "days": 0
     }
   ]
