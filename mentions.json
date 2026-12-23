@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:52:41.202276",
+  "generatedAt": "2026-12-23T19:31:24.837137",
   "directMentions": [
     {
       "source": "truth_social",
@@ -16,32 +16,32 @@
       "ticker": "INTC",
       "keyword": "intel",
       "url": "https://www.trumpstruth.org/statuses/44037"
-    },
-    {
-      "source": "truth_social",
-      "time": "just now",
-      "headline": "Tariffs are bringing Companies from around the World back into the United States! President DONALD J. TRUMPThis Ontario company has been paying $500,000 a week in U.S. tariffs. Now it\u2019s moving two production lines to Texas:",
-      "ticker": null,
-      "keyword": "tariff",
-      "url": "https://www.trumpstruth.org/statuses/44013"
     }
   ],
   "indirectMentions": [
     {
-      "source": "NBC News",
-      "time": "just now",
-      "headline": "Huang tells Nvidia staff, \u2018I let you down\u2019 due to \u2018my personal failings\u2019",
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850"
-    },
-    {
       "source": "Business Insider",
       "time": "just now",
-      "headline": "Alex Karp says whoever invented social dinners 'should be imprisoned for life'",
-      "ticker": "PLTR",
-      "keyword": "palantir",
-      "url": "https://www.businessinsider.com/palantir-alex-karp-social-dinners-imprisoned-2026-12"
+      "headline": "Trump accounts are available to millions of American kids. Here's how they work and how to claim one.",
+      "ticker": "DELL",
+      "keyword": "dell",
+      "url": "https://www.businessinsider.com/what-are-trump-accounts-who-qualifies-how-to-claim-2026-12"
+    },
+    {
+      "source": "Zerohedge.com",
+      "time": "just now",
+      "headline": "Jensen Huang Tells Staff \"I Let You Down\" While A Senator Asks The FBI To Take His Phone",
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "url": "https://www.zerohedge.com/ai/jensen-huang-tells-staff-i-let-you-down-while-senator-asks-fbi-take-his-phone"
+    },
+    {
+      "source": "Breitbart News",
+      "time": "just now",
+      "headline": "Trump Announces Tariffs on Anthracite Coal on National Security Grounds",
+      "ticker": null,
+      "keyword": "tariff",
+      "url": "https://www.breitbart.com/politics/2026/12/22/trump-announces-tariffs-anthracite-coal-national-security-grounds/"
     }
   ],
   "tracked": [
@@ -49,70 +49,70 @@
       "ticker": "INTC",
       "keyword": "intel",
       "at": 58.8,
-      "now": 56.7,
+      "now": 56.995,
       "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 141.22,
-      "now": 135.17,
+      "now": 138.72,
       "days": 3
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 2.99,
-      "now": 2.465,
-      "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 58.8,
-      "now": 56.7,
-      "days": 2
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 141.22,
-      "now": 135.17,
-      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 59.2,
-      "now": 56.7,
-      "days": 0
+      "now": 56.995,
+      "days": 1
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 141.44,
-      "now": 135.17,
-      "days": 0
+      "now": 138.72,
+      "days": 1
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 56.7,
-      "now": 56.7,
+      "now": 56.995,
       "days": 0
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 135.17,
-      "now": 135.17,
+      "now": 138.72,
       "days": 0
     },
     {
       "ticker": "PLTR",
       "keyword": "palantir",
       "at": 204.4219,
-      "now": 204.4219,
+      "now": 207.41,
+      "days": 0
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 56.995,
+      "now": 56.995,
+      "days": 0
+    },
+    {
+      "ticker": "DELL",
+      "keyword": "dell",
+      "at": 357.96,
+      "now": 357.96,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 138.72,
+      "now": 138.72,
       "days": 0
     }
   ]
