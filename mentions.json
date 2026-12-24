@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:31:24.837137",
+  "generatedAt": "2026-12-24T19:28:22.805131",
   "directMentions": [
     {
       "source": "truth_social",
@@ -20,99 +20,113 @@
   ],
   "indirectMentions": [
     {
-      "source": "Business Insider",
+      "source": "Economictimes.com",
       "time": "just now",
-      "headline": "Trump accounts are available to millions of American kids. Here's how they work and how to claim one.",
-      "ticker": "DELL",
-      "keyword": "dell",
-      "url": "https://www.businessinsider.com/what-are-trump-accounts-who-qualifies-how-to-claim-2026-12"
-    },
-    {
-      "source": "Zerohedge.com",
-      "time": "just now",
-      "headline": "Jensen Huang Tells Staff \"I Let You Down\" While A Senator Asks The FBI To Take His Phone",
+      "headline": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
       "ticker": "NVDA",
       "keyword": "nvidia",
-      "url": "https://www.zerohedge.com/ai/jensen-huang-tells-staff-i-let-you-down-while-senator-asks-fbi-take-his-phone"
+      "url": "https://m.economictimes.com/tech/technology/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions/articleshow/136994990.cms"
     },
     {
-      "source": "Breitbart News",
+      "source": "Biztoc.com",
       "time": "just now",
-      "headline": "Trump Announces Tariffs on Anthracite Coal on National Security Grounds",
-      "ticker": null,
-      "keyword": "tariff",
-      "url": "https://www.breitbart.com/politics/2026/12/22/trump-announces-tariffs-anthracite-coal-national-security-grounds/"
+      "headline": "Donald Trump Disclosed a 42% Stake in Trump Media. Today It\u2019s Sliding 6% Toward $2 as DJT Extends an 83% Plunge This Year",
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "url": "https://biztoc.com/x/417a93ddcf342ef0"
+    },
+    {
+      "source": "Fortune",
+      "time": "just now",
+      "headline": "A Trump Account could make a kid a millionaire by 45 with Elon Musk and Michael Dell chipping in\u2014but the math comes with a catch",
+      "ticker": "DELL",
+      "keyword": "dell",
+      "url": "https://fortune.com/article/trump-accounts-elon-musk-michael-dell-how-much-kids-make-millionaire/"
     }
   ],
   "tracked": [
     {
       "ticker": "INTC",
       "keyword": "intel",
-      "at": 58.8,
-      "now": 56.995,
-      "days": 3
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 141.22,
-      "now": 138.72,
-      "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
       "at": 59.2,
-      "now": 56.995,
-      "days": 1
+      "now": 57.07,
+      "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 141.44,
-      "now": 138.72,
-      "days": 1
+      "now": 141.83,
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 56.7,
-      "now": 56.995,
-      "days": 0
+      "now": 57.07,
+      "days": 1
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 135.17,
-      "now": 138.72,
-      "days": 0
+      "now": 141.83,
+      "days": 1
     },
     {
       "ticker": "PLTR",
       "keyword": "palantir",
       "at": 204.4219,
-      "now": 207.41,
-      "days": 0
+      "now": 208.16,
+      "days": 1
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 56.995,
-      "now": 56.995,
+      "now": 57.07,
       "days": 0
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 357.96,
-      "now": 357.96,
+      "now": 369.71,
       "days": 0
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 138.72,
-      "now": 138.72,
+      "now": 141.83,
+      "days": 0
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 57.07,
+      "now": 57.07,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 141.83,
+      "now": 141.83,
+      "days": 0
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 2.07,
+      "now": 2.07,
+      "days": 0
+    },
+    {
+      "ticker": "DELL",
+      "keyword": "dell",
+      "at": 369.71,
+      "now": 369.71,
       "days": 0
     }
   ]
