@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-24T19:28:22.805131",
+  "generatedAt": "2026-12-25T19:15:29.837320",
   "directMentions": [
+    {
+      "source": "truth_social",
+      "time": "just now",
+      "headline": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
+      "ticker": null,
+      "keyword": "tariff",
+      "url": "https://www.trumpstruth.org/statuses/44076"
+    },
     {
       "source": "truth_social",
       "time": "just now",
@@ -20,28 +28,20 @@
   ],
   "indirectMentions": [
     {
-      "source": "Economictimes.com",
+      "source": "Zerohedge.com",
       "time": "just now",
-      "headline": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+      "headline": "\"Veto Machine\" Trump To Sign The Nvidia Bill After All, And Now It's Beijing's Move",
       "ticker": "NVDA",
       "keyword": "nvidia",
-      "url": "https://m.economictimes.com/tech/technology/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions/articleshow/136994990.cms"
+      "url": "https://www.zerohedge.com/ai/veto-machine-trump-sign-nvidia-bill-after-all-and-now-its-beijings-move"
     },
     {
-      "source": "Biztoc.com",
+      "source": "Fark.com",
       "time": "just now",
-      "headline": "Donald Trump Disclosed a 42% Stake in Trump Media. Today It\u2019s Sliding 6% Toward $2 as DJT Extends an 83% Plunge This Year",
+      "headline": "All shiatler clan crypto interests, $TRUMP memecoin, World Liberty Financial, American Bitcoin, and Trump Media & Technology Group's bitcoin hoard have fallen to all-time lows. What a businessman [Amusing]",
       "ticker": "DJT",
       "keyword": "trump media",
-      "url": "https://biztoc.com/x/417a93ddcf342ef0"
-    },
-    {
-      "source": "Fortune",
-      "time": "just now",
-      "headline": "A Trump Account could make a kid a millionaire by 45 with Elon Musk and Michael Dell chipping in\u2014but the math comes with a catch",
-      "ticker": "DELL",
-      "keyword": "dell",
-      "url": "https://fortune.com/article/trump-accounts-elon-musk-michael-dell-how-much-kids-make-millionaire/"
+      "url": "https://www.fark.com/comments/14302658/All-shiatler-clan-crypto-interests-$TRUMP-memecoin-World-Liberty-Financial-American-Bitcoin-Trump-Media-Technology-Groups-bitcoin-hoard-have-fallen-to-all-time-lows-What-a-businessman"
     }
   ],
   "tracked": [
@@ -50,56 +50,56 @@
       "keyword": "intel",
       "at": 59.2,
       "now": 57.07,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 141.44,
       "now": 141.83,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 56.7,
       "now": 57.07,
-      "days": 1
+      "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 135.17,
       "now": 141.83,
-      "days": 1
+      "days": 2
     },
     {
       "ticker": "PLTR",
       "keyword": "palantir",
       "at": 204.4219,
       "now": 208.16,
-      "days": 1
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 56.995,
       "now": 57.07,
-      "days": 0
+      "days": 1
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 357.96,
       "now": 369.71,
-      "days": 0
+      "days": 1
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 138.72,
       "now": 141.83,
-      "days": 0
+      "days": 1
     },
     {
       "ticker": "INTC",
@@ -127,6 +127,27 @@
       "keyword": "dell",
       "at": 369.71,
       "now": 369.71,
+      "days": 0
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 57.07,
+      "now": 57.07,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 141.83,
+      "now": 141.83,
+      "days": 0
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 2.07,
+      "now": 2.07,
       "days": 0
     }
   ]

@@ -179,6 +179,56 @@
       "url": "https://fortune.com/article/trump-accounts-elon-musk-michael-dell-how-much-kids-make-millionaire/",
       "source": "Fortune",
       "direct": false
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2026-12-25T19:15:28.707968",
+      "price_at_detection": null,
+      "headline": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/44076",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "critical minerals",
+      "ticker": null,
+      "date_detected": "2026-12-25T19:15:28.708406",
+      "price_at_detection": null,
+      "headline": "The New York Times wrote another article trying to disparage my many Victories like Greenland, which is effectively a purchase for ZERO Dollars instead of the 10 Trillion Dollars which some say it\u2019s worth or, Venezuela, which was a Complete and Total Victory, and which War has been paid for itself twenty times over, but they disparage in the sense that I say Iran would be as easy as Venezuela, which is not true. Venezuela was a PERFECT Military Attack, and will go down in History as such but, likewise, Iran has been a PERFECT Attack, especially with the Blockade being the Most Successful in Naval History and, in actuality, the fighting only being a very small moment in the eight months in which we have Economically SHUT DOWN Iran. Admiral Stavridis, who David Sanger constantly quotes, is a known loser, not respected in the Military by anybody, and has never had any idea how to win. I only win, but the drumbeat from the Democrats such as \u201cAffordability, Affordability, Affordability,\u201d when THEY, the Dems, caused the prices to rise (but I\u2019ve brought them down!), or no more money for Iran, when they spent hundreds of times more in \u201ctheir\u201d Wars, lost thousands of times more Military men/women than I have, and they lost, and I won, in Venezuela and Iran (which is fighting for its survival without us fighting at all \u2014 We\u2019re just there, \u201changing around,\u201d as we\u2019ve been for 90% of this so-called Conflict). See chart attached. The New York Times should get somebody who writes the TRUTH, and perhaps they would start doing a lot better. Their Editorials, as an example, are the exact opposite of the TRUTH. They refuse to give credit where credit is due. I got Greenland, got Venezuela, and am very close to closing out Iran. In addition, I\u2019ve created the Greatest Economy in History, the Highest Stock Prices in History, and almost everything else, the Greatest in History \u2013 But then they bring up the Midterms, from which other Presidents have suffered far worse but, remember, I WASN\u2019T ON THE BALLOT and, if I was, WE WOULD HAVE WON, BY A LOT! The New York Times, and The Wall Street Journal, for that matter, are getting smaller and smaller by the day because they no longer have credibility. They still haven\u2019t recovered from my three Election Wins, and probably never will, but that\u2019s OK, we\u2019ll just keep fighting! President DONALD J. TRUMPMike Waltz: \"Lebanon and Israel talking for the first time. \u00a0Trump's 20 Point Peace Plan adopted without opposition by the UN Security Council.\u00a0All Israeli Hostages, alive and deceased, returned to their families. \u00a0Syria moving in a positive direction, post Assad.\u00a0Abraham Accords expanded to Kazakhstan, and enhanced between Morocco and Israel.\u00a0 \u00a0Arab and Israeli soldiers are defending each other because of the Abraham Accords.\u00a0Iraq is taking on the Iranian backed Shia militias. \u00a0Azerbaijan and Armenia signing TRIPP Marshall corridor after fighting two Wars under Biden. \u00a0India and Pakistan de-escalated from a potential Nuclear Conflict. \u00a0DRC Congo, Washington Accords.\u00a0Cambodia, Thailand Border dispute being managed.\u00a0Russia and Ukraine, at least talking in the same room with multiple CEASEFIRES.\u00a0 \u00a0Iranian Nuclear Program devastated along with their Military and Autonomy.\u00a0Homeland safer with Arctic, Southern Border, and Panama Canal secured.\u00a0Greenland Deal done. \u00a011 Icebreakers underway. \u00a0Critical minerals and supply chains returning home. \u00a0NATO moving towards 5% GDP defense spending.\"",
+      "url": "https://www.trumpstruth.org/statuses/44039",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2026-12-25T19:15:29.198678",
+      "price_at_detection": 57.07,
+      "headline": "Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to Trump:",
+      "url": "https://www.trumpstruth.org/statuses/44037",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2026-12-25T19:15:29.332688",
+      "price_at_detection": 141.83,
+      "headline": "\"Veto Machine\" Trump To Sign The Nvidia Bill After All, And Now It's Beijing's Move",
+      "url": "https://www.zerohedge.com/ai/veto-machine-trump-sign-nvidia-bill-after-all-and-now-its-beijings-move",
+      "source": "Zerohedge.com",
+      "direct": false
+    },
+    {
+      "keyword": "trump media",
+      "ticker": "DJT",
+      "date_detected": "2026-12-25T19:15:29.445029",
+      "price_at_detection": 2.07,
+      "headline": "All shiatler clan crypto interests, $TRUMP memecoin, World Liberty Financial, American Bitcoin, and Trump Media & Technology Group's bitcoin hoard have fallen to all-time lows. What a businessman [Amusing]",
+      "url": "https://www.fark.com/comments/14302658/All-shiatler-clan-crypto-interests-$TRUMP-memecoin-World-Liberty-Financial-American-Bitcoin-Trump-Media-Technology-Groups-bitcoin-hoard-have-fallen-to-all-time-lows-What-a-businessman",
+      "source": "Fark.com",
+      "direct": false
     }
   ]
 }
