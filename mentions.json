@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:58:54.102656",
+  "generatedAt": "2026-12-27T18:25:08.068216",
   "directMentions": [
     {
       "source": "truth_social",
@@ -8,75 +8,74 @@
       "ticker": null,
       "keyword": "tariff",
       "url": "https://www.trumpstruth.org/statuses/44076"
-    },
-    {
-      "source": "truth_social",
-      "time": "just now",
-      "headline": "The New York Times wrote another article trying to disparage my many Victories like Greenland, which is effectively a purchase for ZERO Dollars instead of the 10 Trillion Dollars which some say it\u2019s worth or, Venezuela, which was a Complete and Total Victory, and which War has been paid for itself twenty times over, but they disparage in the sense that I say Iran would be as easy as Venezuela, which is not true. Venezuela was a PERFECT Military Attack, and will go down in History as such but, likewise, Iran has been a PERFECT Attack, especially with the Blockade being the Most Successful in Naval History and, in actuality, the fighting only being a very small moment in the eight months in which we have Economically SHUT DOWN Iran. Admiral Stavridis, who David Sanger constantly quotes, is a known loser, not respected in the Military by anybody, and has never had any idea how to win. I only win, but the drumbeat from the Democrats such as \u201cAffordability, Affordability, Affordability,\u201d when THEY, the Dems, caused the prices to rise (but I\u2019ve brought them down!), or no more money for Iran, when they spent hundreds of times more in \u201ctheir\u201d Wars, lost thousands of times more Military men/women than I have, and they lost, and I won, in Venezuela and Iran (which is fighting for its survival without us fighting at all \u2014 We\u2019re just there, \u201changing around,\u201d as we\u2019ve been for 90% of this so-called Conflict). See chart attached. The New York Times should get somebody who writes the TRUTH, and perhaps they would start doing a lot better. Their Editorials, as an example, are the exact opposite of the TRUTH. They refuse to give credit where credit is due. I got Greenland, got Venezuela, and am very close to closing out Iran. In addition, I\u2019ve created the Greatest Economy in History, the Highest Stock Prices in History, and almost everything else, the Greatest in History \u2013 But then they bring up the Midterms, from which other Presidents have suffered far worse but, remember, I WASN\u2019T ON THE BALLOT and, if I was, WE WOULD HAVE WON, BY A LOT! The New York Times, and The Wall Street Journal, for that matter, are getting smaller and smaller by the day because they no longer have credibility. They still haven\u2019t recovered from my three Election Wins, and probably never will, but that\u2019s OK, we\u2019ll just keep fighting! President DONALD J. TRUMPMike Waltz: \"Lebanon and Israel talking for the first time. \u00a0Trump's 20 Point Peace Plan adopted without opposition by the UN Security Council.\u00a0All Israeli Hostages, alive and deceased, returned to their families. \u00a0Syria moving in a positive direction, post Assad.\u00a0Abraham Accords expanded to Kazakhstan, and enhanced between Morocco and Israel.\u00a0 \u00a0Arab and Israeli soldiers are defending each other because of the Abraham Accords.\u00a0Iraq is taking on the Iranian backed Shia militias. \u00a0Azerbaijan and Armenia signing TRIPP Marshall corridor after fighting two Wars under Biden. \u00a0India and Pakistan de-escalated from a potential Nuclear Conflict. \u00a0DRC Congo, Washington Accords.\u00a0Cambodia, Thailand Border dispute being managed.\u00a0Russia and Ukraine, at least talking in the same room with multiple CEASEFIRES.\u00a0 \u00a0Iranian Nuclear Program devastated along with their Military and Autonomy.\u00a0Homeland safer with Arctic, Southern Border, and Panama Canal secured.\u00a0Greenland Deal done. \u00a011 Icebreakers underway. \u00a0Critical minerals and supply chains returning home. \u00a0NATO moving towards 5% GDP defense spending.\"",
-      "ticker": null,
-      "keyword": "critical minerals",
-      "url": "https://www.trumpstruth.org/statuses/44039"
-    },
-    {
-      "source": "truth_social",
-      "time": "just now",
-      "headline": "Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to Trump:",
-      "ticker": "INTC",
-      "keyword": "intel",
-      "url": "https://www.trumpstruth.org/statuses/44037"
     }
   ],
   "indirectMentions": [
     {
-      "source": "The Next Web",
+      "source": "Politicalwire.com",
       "time": "just now",
-      "headline": "AI labs\u2019 own safety group adds Nvidia and SpaceX as its role grows",
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "url": "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules"
+      "headline": "The Year the Big Tech Backlash Got Real",
+      "ticker": "INTC",
+      "keyword": "intel",
+      "url": "https://politicalwire.com/2026/12/26/the-year-the-big-tech-backlash-got-real/"
+    },
+    {
+      "source": "Biztoc.com",
+      "time": "just now",
+      "headline": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money",
+      "ticker": "DELL",
+      "keyword": "dell",
+      "url": "https://biztoc.com/x/d0e36a255e55bc73"
     }
   ],
   "tracked": [
     {
       "ticker": "INTC",
       "keyword": "intel",
-      "at": 56.7,
-      "now": 57.07,
-      "days": 3
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 135.17,
-      "now": 141.83,
-      "days": 3
-    },
-    {
-      "ticker": "PLTR",
-      "keyword": "palantir",
-      "at": 204.4219,
-      "now": 208.16,
-      "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
       "at": 56.995,
       "now": 57.07,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 357.96,
       "now": 369.71,
-      "days": 2
+      "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 138.72,
       "now": 141.83,
+      "days": 3
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 57.07,
+      "now": 57.07,
+      "days": 2
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 141.83,
+      "now": 141.83,
+      "days": 2
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 2.07,
+      "now": 2.07,
+      "days": 2
+    },
+    {
+      "ticker": "DELL",
+      "keyword": "dell",
+      "at": 369.71,
+      "now": 369.71,
       "days": 2
     },
     {
@@ -101,10 +100,17 @@
       "days": 1
     },
     {
-      "ticker": "DELL",
-      "keyword": "dell",
-      "at": 369.71,
-      "now": 369.71,
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 57.07,
+      "now": 57.07,
+      "days": 1
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 141.83,
+      "now": 141.83,
       "days": 1
     },
     {
@@ -115,31 +121,10 @@
       "days": 0
     },
     {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 141.83,
-      "now": 141.83,
-      "days": 0
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 2.07,
-      "now": 2.07,
-      "days": 0
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 57.07,
-      "now": 57.07,
-      "days": 0
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 141.83,
-      "now": 141.83,
+      "ticker": "DELL",
+      "keyword": "dell",
+      "at": 369.71,
+      "now": 369.71,
       "days": 0
     }
   ]
