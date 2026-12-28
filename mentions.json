@@ -1,130 +1,110 @@
 {
-  "generatedAt": "2026-12-27T18:25:08.068216",
+  "generatedAt": "2026-12-28T23:17:52.887780",
   "directMentions": [
     {
       "source": "truth_social",
       "time": "just now",
-      "headline": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
+      "headline": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who called out the problems of allowing China to dominate World Trade. I was the lone voice into the wind, and now I am the lone voice of reason in the exact opposite direction. Importantly, the Export Controls Modernization Act of 2026 hurts the Farmers of the United States more than any other Legislation ever put forth. These are Farm purchases, the magnitude of which, would have transformed the Heartland. China was preparing to double its purchase of Agriculture, including Soybeans, Wheat, Corn, Pork, and everything else, with the Biggest Ag Order, by far, in American History \u2014 Now, all of that is DEAD \u2014 And this, in order to show false bravado, and how \u201ctough\u201d certain Senators are. We already have Legislation that gives us the powers necessary to do what has to be done to protect Chips, etc. Remember, almost all Chips are made in China (Taiwan!), but I\u2019m the one solving that problem because the Biggest Chipmakers are now building massive Factories and Chipmaking Plants in the United States, and were getting ready to announce even more. We would have had, in the not too distant future, more than 50% of the Chips being made throughout the World, right here in the U.S.A. where, currently, we have almost none. These Factories, because of TARIFFS, are currently under construction, and will soon be completed. They are the Biggest, of any kind, in the World! That\u2019s better than any unnecessary Legislation \u2014 Legislation that we, largely, already have. Our Farmers will be hurt, our Prescription Drug Manufacturers will be hurt, and everyone else that I can think of, including the American Taxpayer, will be hurt. One week ago, we had the Best Relationship with China in our History. Now, because of this hostile and insulting Legislation, that is all washed away! Farmers, and everyone else, will be forced to pay a very Big Price. At a minimum, China will end up making their own Chips, and not at all be reliant, as it is now, on the U.S.A. They will greatly accelerate their Chipmaking process which, until this ridiculous Bill was passed, they had no intention of doing, and that will be the least harm that we\u2019re talking about. I won\u2019t go into the details of the far more dangerous \u201charms\u201d that are likely to happen. That\u2019s the way it is, but somehow, I\u2019ll find a way for America to get through it \u2014 I always do! Therefore, I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security. Thank you for your attention to this matter. President DONALD J. TRUMP",
       "ticker": null,
       "keyword": "tariff",
-      "url": "https://www.trumpstruth.org/statuses/44076"
+      "url": "https://www.trumpstruth.org/statuses/44092"
     }
   ],
   "indirectMentions": [
     {
-      "source": "Politicalwire.com",
+      "source": "TechRadar",
       "time": "just now",
-      "headline": "The Year the Big Tech Backlash Got Real",
+      "headline": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China \u2014 two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
       "ticker": "INTC",
       "keyword": "intel",
-      "url": "https://politicalwire.com/2026/12/26/the-year-the-big-tech-backlash-got-real/"
+      "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion"
     },
     {
-      "source": "Biztoc.com",
+      "source": "TechRadar",
       "time": "just now",
-      "headline": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money",
+      "headline": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China \u2014 two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion"
+    },
+    {
+      "source": "Business Insider",
+      "time": "just now",
+      "headline": "Microsoft CEO Satya Nadella isn't so sure AI will leave people better off",
       "ticker": "DELL",
       "keyword": "dell",
-      "url": "https://biztoc.com/x/d0e36a255e55bc73"
+      "url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12"
     }
   ],
   "tracked": [
     {
       "ticker": "INTC",
       "keyword": "intel",
-      "at": 56.995,
-      "now": 57.07,
-      "days": 3
-    },
-    {
-      "ticker": "DELL",
-      "keyword": "dell",
-      "at": 357.96,
-      "now": 369.71,
+      "at": 57.07,
+      "now": 58.44,
       "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
-      "at": 138.72,
-      "now": 141.83,
+      "at": 141.83,
+      "now": 141.85,
+      "days": 3
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 2.07,
+      "now": 1.88,
       "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.07,
-      "now": 57.07,
+      "now": 58.44,
       "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 141.83,
-      "now": 141.83,
+      "now": 141.85,
       "days": 2
     },
     {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 2.07,
-      "now": 2.07,
-      "days": 2
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 57.07,
+      "now": 58.44,
+      "days": 1
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 369.71,
-      "now": 369.71,
-      "days": 2
+      "now": 357.63,
+      "days": 1
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
-      "at": 57.07,
-      "now": 57.07,
-      "days": 1
+      "at": 58.44,
+      "now": 58.44,
+      "days": 0
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
-      "at": 141.83,
-      "now": 141.83,
-      "days": 1
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 2.07,
-      "now": 2.07,
-      "days": 1
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 57.07,
-      "now": 57.07,
-      "days": 1
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 141.83,
-      "now": 141.83,
-      "days": 1
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 57.07,
-      "now": 57.07,
+      "at": 141.85,
+      "now": 141.85,
       "days": 0
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
-      "at": 369.71,
-      "now": 369.71,
+      "at": 357.63,
+      "now": 357.63,
       "days": 0
     }
   ]
