@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:17:52.887780",
+  "generatedAt": "2026-12-29T20:42:08.884998",
   "directMentions": [
     {
       "source": "truth_social",
@@ -12,28 +12,36 @@
   ],
   "indirectMentions": [
     {
-      "source": "TechRadar",
+      "source": "On3.com",
       "time": "just now",
-      "headline": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China \u2014 two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
-      "ticker": "INTC",
-      "keyword": "intel",
-      "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion"
-    },
-    {
-      "source": "TechRadar",
-      "time": "just now",
-      "headline": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China \u2014 two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion"
-    },
-    {
-      "source": "Business Insider",
-      "time": "just now",
-      "headline": "Microsoft CEO Satya Nadella isn't so sure AI will leave people better off",
+      "headline": "Report: NCAA board extends 2027 transfer portal window through February 8",
       "ticker": "DELL",
       "keyword": "dell",
-      "url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12"
+      "url": "https://on3.com/news/ncaa-board-extends-2027-transfer-portal-window-february-8/"
+    },
+    {
+      "source": "Radaronline.com",
+      "time": "just now",
+      "headline": "Fired Press Sec. Katie Zacharia Claims a 'Communist Is Running NYC' and Praises Disgraced CEO Jensen Huang in Shocking Meltdown",
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "url": "https://radaronline.com/p/katie-zacharia-claims-communist-running-nyc-praises-jensen-huang/"
+    },
+    {
+      "source": "Economictimes.com",
+      "time": "just now",
+      "headline": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
+      "ticker": "INTC",
+      "keyword": "intel",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms"
+    },
+    {
+      "source": "Ibtimes.com.au",
+      "time": "just now",
+      "headline": "USA Rare Earth Stock Jumps 6% as Trump Clears Way for China Chip Curbs and Fears Grow Over Mineral Supplies",
+      "ticker": "USAR",
+      "keyword": "usa rare earth",
+      "url": "https://www.ibtimes.com.au/usa-rare-earth-shares-rise-china-chip-law-1882114"
     }
   ],
   "tracked": [
@@ -41,70 +49,77 @@
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.07,
-      "now": 58.44,
+      "now": 57.585,
       "days": 3
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 141.83,
-      "now": 141.85,
-      "days": 3
-    },
-    {
-      "ticker": "DJT",
-      "keyword": "trump media",
-      "at": 2.07,
-      "now": 1.88,
+      "now": 140.03,
       "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.07,
-      "now": 58.44,
+      "now": 57.585,
       "days": 2
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 141.83,
-      "now": 141.85,
-      "days": 2
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 57.07,
-      "now": 58.44,
-      "days": 1
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 369.71,
-      "now": 357.63,
-      "days": 1
+      "now": 359.65,
+      "days": 2
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 58.44,
-      "now": 58.44,
+      "now": 57.585,
       "days": 0
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 141.85,
-      "now": 141.85,
+      "now": 140.03,
       "days": 0
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 357.63,
-      "now": 357.63,
+      "now": 359.65,
+      "days": 0
+    },
+    {
+      "ticker": "DELL",
+      "keyword": "dell",
+      "at": 359.65,
+      "now": 359.65,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 140.03,
+      "now": 140.03,
+      "days": 0
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 57.585,
+      "now": 57.585,
+      "days": 0
+    },
+    {
+      "ticker": "USAR",
+      "keyword": "usa rare earth",
+      "at": 7.32,
+      "now": 7.32,
       "days": 0
     }
   ]
