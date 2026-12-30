@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:42:08.884998",
+  "generatedAt": "2026-12-30T23:31:38.972420",
   "directMentions": [
     {
       "source": "truth_social",
@@ -12,36 +12,44 @@
   ],
   "indirectMentions": [
     {
-      "source": "On3.com",
+      "source": "Mediaite",
       "time": "just now",
-      "headline": "Report: NCAA board extends 2027 transfer portal window through February 8",
-      "ticker": "DELL",
-      "keyword": "dell",
-      "url": "https://on3.com/news/ncaa-board-extends-2027-transfer-portal-window-february-8/"
+      "headline": "Federal Judge Deals Blow to Trump Media, Finds Sale of Quick Access to President\u2019s Posts Likely Unconstitutional",
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "url": "https://www.mediaite.com/media/news/federal-judge-deals-blow-to-trump-media-finds-sale-of-quick-access-to-presidents-posts-likely-unconstitutional/"
     },
     {
-      "source": "Radaronline.com",
+      "source": "Biztoc.com",
       "time": "just now",
-      "headline": "Fired Press Sec. Katie Zacharia Claims a 'Communist Is Running NYC' and Praises Disgraced CEO Jensen Huang in Shocking Meltdown",
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "url": "https://radaronline.com/p/katie-zacharia-claims-communist-running-nyc-praises-jensen-huang/"
+      "headline": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
+      "ticker": "COIN",
+      "keyword": "coinbase",
+      "url": "https://biztoc.com/x/84c4b7fcc17316ea"
     },
     {
-      "source": "Economictimes.com",
+      "source": "pymnts.com",
       "time": "just now",
-      "headline": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
+      "headline": "Enterprise Race to Add AI Capabilities Drives Global M&A to Near-Record $5.1 Trillion",
       "ticker": "INTC",
       "keyword": "intel",
-      "url": "https://m.economictimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms"
+      "url": "https://www.pymnts.com/news/acquiring/2026/enterprise-race-to-add-ai-capabilities-drives-global-m-and-a-to-near-record-5-1-trillion/"
     },
     {
-      "source": "Ibtimes.com.au",
+      "source": "ClutchPoints",
       "time": "just now",
-      "headline": "USA Rare Earth Stock Jumps 6% as Trump Clears Way for China Chip Curbs and Fears Grow Over Mineral Supplies",
-      "ticker": "USAR",
-      "keyword": "usa rare earth",
-      "url": "https://www.ibtimes.com.au/usa-rare-earth-shares-rise-china-chip-law-1882114"
+      "headline": "Donald Trump set to sign Protect College Sports Act on transfer portal opening day",
+      "ticker": "DELL",
+      "keyword": "dell",
+      "url": "https://clutchpoints.com/ncaa-football/ncaa-football-news-donald-trump-set-to-sign-protect-college-sports-act-on-transfer-portal-opening-day"
+    },
+    {
+      "source": "Biztoc.com",
+      "time": "just now",
+      "headline": "Trump Let the Chip Export Bill Move Forward\u2014Why I\u2019m Still Buying Nvidia Around $140",
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "url": "https://biztoc.com/x/0162d342cdfbf463"
     }
   ],
   "tracked": [
@@ -49,77 +57,98 @@
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.07,
-      "now": 57.585,
+      "now": 56.57,
       "days": 3
-    },
-    {
-      "ticker": "NVDA",
-      "keyword": "nvidia",
-      "at": 141.83,
-      "now": 140.03,
-      "days": 3
-    },
-    {
-      "ticker": "INTC",
-      "keyword": "intel",
-      "at": 57.07,
-      "now": 57.585,
-      "days": 2
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 369.71,
-      "now": 359.65,
-      "days": 2
+      "now": 359.36,
+      "days": 3
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 58.44,
-      "now": 57.585,
-      "days": 0
+      "now": 56.57,
+      "days": 2
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 141.85,
-      "now": 140.03,
-      "days": 0
+      "now": 136.67,
+      "days": 2
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 357.63,
-      "now": 359.65,
-      "days": 0
+      "now": 359.36,
+      "days": 2
     },
     {
       "ticker": "DELL",
       "keyword": "dell",
       "at": 359.65,
-      "now": 359.65,
-      "days": 0
+      "now": 359.36,
+      "days": 1
     },
     {
       "ticker": "NVDA",
       "keyword": "nvidia",
       "at": 140.03,
-      "now": 140.03,
-      "days": 0
+      "now": 136.67,
+      "days": 1
     },
     {
       "ticker": "INTC",
       "keyword": "intel",
       "at": 57.585,
-      "now": 57.585,
-      "days": 0
+      "now": 56.57,
+      "days": 1
     },
     {
       "ticker": "USAR",
       "keyword": "usa rare earth",
       "at": 7.32,
-      "now": 7.32,
+      "now": 6.63,
+      "days": 1
+    },
+    {
+      "ticker": "DJT",
+      "keyword": "trump media",
+      "at": 1.625,
+      "now": 1.625,
+      "days": 0
+    },
+    {
+      "ticker": "COIN",
+      "keyword": "coinbase",
+      "at": 93.3,
+      "now": 93.3,
+      "days": 0
+    },
+    {
+      "ticker": "INTC",
+      "keyword": "intel",
+      "at": 56.57,
+      "now": 56.57,
+      "days": 0
+    },
+    {
+      "ticker": "DELL",
+      "keyword": "dell",
+      "at": 359.36,
+      "now": 359.36,
+      "days": 0
+    },
+    {
+      "ticker": "NVDA",
+      "keyword": "nvidia",
+      "at": 136.67,
+      "now": 136.67,
       "days": 0
     }
   ]
