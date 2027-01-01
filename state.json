@@ -189,6 +189,46 @@
       "url": "https://nypost.com/2026/12/30/business/nvidia-boss-jensen-huang-flew-to-china-with-trump-then-met-suspected-spy-lover-at-luxury-hotel-we-had-a-short-celebration/",
       "source": "New York Post",
       "direct": false
+    },
+    {
+      "keyword": "tariff",
+      "ticker": null,
+      "date_detected": "2027-01-01T20:46:14.996305",
+      "price_at_detection": null,
+      "headline": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who called out the problems of allowing China to dominate World Trade. I was the lone voice into the wind, and now I am the lone voice of reason in the exact opposite direction. Importantly, the Export Controls Modernization Act of 2026 hurts the Farmers of the United States more than any other Legislation ever put forth. These are Farm purchases, the magnitude of which, would have transformed the Heartland. China was preparing to double its purchase of Agriculture, including Soybeans, Wheat, Corn, Pork, and everything else, with the Biggest Ag Order, by far, in American History \u2014 Now, all of that is DEAD \u2014 And this, in order to show false bravado, and how \u201ctough\u201d certain Senators are. We already have Legislation that gives us the powers necessary to do what has to be done to protect Chips, etc. Remember, almost all Chips are made in China (Taiwan!), but I\u2019m the one solving that problem because the Biggest Chipmakers are now building massive Factories and Chipmaking Plants in the United States, and were getting ready to announce even more. We would have had, in the not too distant future, more than 50% of the Chips being made throughout the World, right here in the U.S.A. where, currently, we have almost none. These Factories, because of TARIFFS, are currently under construction, and will soon be completed. They are the Biggest, of any kind, in the World! That\u2019s better than any unnecessary Legislation \u2014 Legislation that we, largely, already have. Our Farmers will be hurt, our Prescription Drug Manufacturers will be hurt, and everyone else that I can think of, including the American Taxpayer, will be hurt. One week ago, we had the Best Relationship with China in our History. Now, because of this hostile and insulting Legislation, that is all washed away! Farmers, and everyone else, will be forced to pay a very Big Price. At a minimum, China will end up making their own Chips, and not at all be reliant, as it is now, on the U.S.A. They will greatly accelerate their Chipmaking process which, until this ridiculous Bill was passed, they had no intention of doing, and that will be the least harm that we\u2019re talking about. I won\u2019t go into the details of the far more dangerous \u201charms\u201d that are likely to happen. That\u2019s the way it is, but somehow, I\u2019ll find a way for America to get through it \u2014 I always do! Therefore, I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security. Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "url": "https://www.trumpstruth.org/statuses/44092",
+      "source": "truth_social",
+      "direct": true
+    },
+    {
+      "keyword": "intel",
+      "ticker": "INTC",
+      "date_detected": "2027-01-01T20:46:15.749564",
+      "price_at_detection": 55.52,
+      "headline": "2027 will be the year of the AI backlash",
+      "url": "https://siliconangle.com/2026/12/31/2027-will-be-the-year-of-the-ai-backlash/",
+      "source": "SiliconANGLE News",
+      "direct": false
+    },
+    {
+      "keyword": "nvidia",
+      "ticker": "NVDA",
+      "date_detected": "2027-01-01T20:46:15.924743",
+      "price_at_detection": 134.85,
+      "headline": "Data Center Space Race: Nvidia-Backed Starcloud Challenges Musk's SpaceX",
+      "url": "https://biztoc.com/x/0643544aeded4821",
+      "source": "Biztoc.com",
+      "direct": false
+    },
+    {
+      "keyword": "trump media",
+      "ticker": "DJT",
+      "date_detected": "2027-01-01T20:46:16.142383",
+      "price_at_detection": 1.72,
+      "headline": "Trump Media Is Up 4% Today but Still Down 87% in 2026 After the Nuclear Fusion Pivot. What Will It Take to Get DJT Stock Back to $2?",
+      "url": "https://biztoc.com/x/90b56e7dc3d0ce51",
+      "source": "Biztoc.com",
+      "direct": false
     }
   ]
 }
